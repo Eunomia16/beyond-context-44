@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html data-src-ver="475ea725" lang="zh-CN" data-inspector-id="html:475ea725:0">
+<head data-inspector-id="html:475ea725:1"><base href="/app/app_17jxjda0zzt/"><script src="https://lf3-short.ibytedapm.com/slardar/fe/sdk-web/browser.cn.js" crossorigin="anonymous"></script><script>if(window.Slardar){Slardar("context.merge",{app_id:"app_17jxjda0zzt",user_id:"",tenant_id:"5892114050",app_type:"9",arch_type:"4"});Slardar("init",{bid:"flow_web",env:"cn-release-production-samantha"});Slardar("start")}</script><script>(function(e,t){e.LogAnalyticsObject=t;if(!e[t]){function c(){c.q.push(arguments)}c.q=[];e[t]=c}e[t].l=+new Date})(window,"collectEvent");var s=document.createElement("script");s.src="https://lf3-cdn-tos.bytescm.com/obj/static/log-sdk/collect/5.1/collect.js";s.crossOrigin="anonymous";s.async=true;s.onerror=function(){console.warn("Failed to load Tea script")};document.head.appendChild(s)</script><script>window.appId="app_17jxjda0zzt";window.userId="";window.tenantId="5892114050";window.csrfToken="";window.appEnv="runtime";window.__teaChannelDomain__="https://mcs-bd.feishu.cn";window.__miaodaCommentIframeOrigin__="https://comment.doubao.link";globalThis.CLIENT_BASE_PATH="/app/app_17jxjda0zzt";globalThis.ENVIRONMENT="online"</script><script>"use strict";var MiaodaRuntime=(()=>{var Ne=Object.create;var M=Object.defineProperty;var Fe=Object.getOwnPropertyDescriptor;var He=Object.getOwnPropertyNames;var xe=Object.getPrototypeOf,Oe=Object.prototype.hasOwnProperty;var D=(t,e)=>()=>(e||t((e={exports:{}}).exports,e),e.exports),G=(t,e)=>{for(var o in e)M(t,o,{get:e[o],enumerable:!0})},Q=(t,e,o,h)=>{if(e&&typeof e=="object"||typeof e=="function")for(let l of He(e))!Oe.call(t,l)&&l!==o&&M(t,l,{get:()=>e[l],enumerable:!(h=Fe(e,l))||h.enumerable});return t};var Z=(t,e,o)=>(o=t!=null?Ne(xe(t)):{},Q(e||!t||!t.__esModule?M(o,"default",{value:t,enumerable:!0}):o,t)),De=t=>Q(M({},"__esModule",{value:!0}),t);var ee=D((Y,B)=>{"use strict";(function(t){"use strict";function e(n,m){var r=(n&65535)+(m&65535),I=(n>>16)+(m>>16)+(r>>16);return I<<16|r&65535}function o(n,m){return n<<m|n>>>32-m}function h(n,m,r,I,k,S){return e(o(e(e(m,n),e(I,S)),k),r)}function l(n,m,r,I,k,S,E){return h(m&r|~m&I,n,m,k,S,E)}function p(n,m,r,I,k,S,E){return h(m&I|r&~I,n,m,k,S,E)}function f(n,m,r,I,k,S,E){return h(m^r^I,n,m,k,S,E)}function g(n,m,r,I,k,S,E){return h(r^(m|~I),n,m,k,S,E)}function v(n,m){n[m>>5]|=128<<m%32,n[(m+64>>>9<<4)+14]=m;var r,I,k,S,E,c=1732584193,s=-271733879,d=-1732584194,a=271733878;for(r=0;r<n.length;r+=16)I=c,k=s,S=d,E=a,c=l(c,s,d,a,n[r],7,-680876936),a=l(a,c,s,d,n[r+1],12,-389564586),d=l(d,a,c,s,n[r+2],17,606105819),s=l(s,d,a,c,n[r+3],22,-1044525330),c=l(c,s,d,a,n[r+4],7,-176418897),a=l(a,c,s,d,n[r+5],12,1200080426),d=l(d,a,c,s,n[r+6],17,-1473231341),s=l(s,d,a,c,n[r+7],22,-45705983),c=l(c,s,d,a,n[r+8],7,1770035416),a=l(a,c,s,d,n[r+9],12,-1958414417),d=l(d,a,c,s,n[r+10],17,-42063),s=l(s,d,a,c,n[r+11],22,-1990404162),c=l(c,s,d,a,n[r+12],7,1804603682),a=l(a,c,s,d,n[r+13],12,-40341101),d=l(d,a,c,s,n[r+14],17,-1502002290),s=l(s,d,a,c,n[r+15],22,1236535329),c=p(c,s,d,a,n[r+1],5,-165796510),a=p(a,c,s,d,n[r+6],9,-1069501632),d=p(d,a,c,s,n[r+11],14,643717713),s=p(s,d,a,c,n[r],20,-373897302),c=p(c,s,d,a,n[r+5],5,-701558691),a=p(a,c,s,d,n[r+10],9,38016083),d=p(d,a,c,s,n[r+15],14,-660478335),s=p(s,d,a,c,n[r+4],20,-405537848),c=p(c,s,d,a,n[r+9],5,568446438),a=p(a,c,s,d,n[r+14],9,-1019803690),d=p(d,a,c,s,n[r+3],14,-187363961),s=p(s,d,a,c,n[r+8],20,1163531501),c=p(c,s,d,a,n[r+13],5,-1444681467),a=p(a,c,s,d,n[r+2],9,-51403784),d=p(d,a,c,s,n[r+7],14,1735328473),s=p(s,d,a,c,n[r+12],20,-1926607734),c=f(c,s,d,a,n[r+5],4,-378558),a=f(a,c,s,d,n[r+8],11,-2022574463),d=f(d,a,c,s,n[r+11],16,1839030562),s=f(s,d,a,c,n[r+14],23,-35309556),c=f(c,s,d,a,n[r+1],4,-1530992060),a=f(a,c,s,d,n[r+4],11,1272893353),d=f(d,a,c,s,n[r+7],16,-155497632),s=f(s,d,a,c,n[r+10],23,-1094730640),c=f(c,s,d,a,n[r+13],4,681279174),a=f(a,c,s,d,n[r],11,-358537222),d=f(d,a,c,s,n[r+3],16,-722521979),s=f(s,d,a,c,n[r+6],23,76029189),c=f(c,s,d,a,n[r+9],4,-640364487),a=f(a,c,s,d,n[r+12],11,-421815835),d=f(d,a,c,s,n[r+15],16,530742520),s=f(s,d,a,c,n[r+2],23,-995338651),c=g(c,s,d,a,n[r],6,-198630844),a=g(a,c,s,d,n[r+7],10,1126891415),d=g(d,a,c,s,n[r+14],15,-1416354905),s=g(s,d,a,c,n[r+5],21,-57434055),c=g(c,s,d,a,n[r+12],6,1700485571),a=g(a,c,s,d,n[r+3],10,-1894986606),d=g(d,a,c,s,n[r+10],15,-1051523),s=g(s,d,a,c,n[r+1],21,-2054922799),c=g(c,s,d,a,n[r+8],6,1873313359),a=g(a,c,s,d,n[r+15],10,-30611744),d=g(d,a,c,s,n[r+6],15,-1560198380),s=g(s,d,a,c,n[r+13],21,1309151649),c=g(c,s,d,a,n[r+4],6,-145523070),a=g(a,c,s,d,n[r+11],10,-1120210379),d=g(d,a,c,s,n[r+2],15,718787259),s=g(s,d,a,c,n[r+9],21,-343485551),c=e(c,I),s=e(s,k),d=e(d,S),a=e(a,E);return[c,s,d,a]}function L(n){var m,r="",I=n.length*32;for(m=0;m<I;m+=8)r+=String.fromCharCode(n[m>>5]>>>m%32&255);return r}function w(n){var m,r=[];for(r[(n.length>>2)-1]=void 0,m=0;m<r.length;m+=1)r[m]=0;var I=n.length*8;for(m=0;m<I;m+=8)r[m>>5]|=(n.charCodeAt(m/8)&255)<<m%32;return r}function C(n){return L(v(w(n),n.length*8))}function T(n,m){var r,I=w(n),k=[],S=[],E;for(k[15]=S[15]=void 0,I.length>16&&(I=v(I,n.length*8)),r=0;r<16;r+=1)k[r]=I[r]^909522486,S[r]=I[r]^1549556828;return E=v(k.concat(w(m)),512+m.length*8),L(v(S.concat(E),640))}function _(n){var m="0123456789abcdef",r="",I,k;for(k=0;k<n.length;k+=1)I=n.charCodeAt(k),r+=m.charAt(I>>>4&15)+m.charAt(I&15);return r}function R(n){return unescape(encodeURIComponent(n))}function i(n){return C(R(n))}function u(n){return _(i(n))}function b(n,m){return T(R(n),R(m))}function y(n,m){return _(b(n,m))}function P(n,m,r){return m?r?b(m,n):y(m,n):r?i(n):u(n)}typeof define=="function"&&define.amd?define(function(){return P}):typeof B=="object"&&B.exports?B.exports=P:t.md5=P})(Y)});var ne=D((N,te)=>{"use strict";(function(t,e){typeof N=="object"?te.exports=N=e():typeof define=="function"&&define.amd?define([],e):t.CryptoJS=e()})(N,function(){var t=t||(function(e,o){var h=Object.create||(function(){function i(){}return function(u){var b;return i.prototype=u,b=new i,i.prototype=null,b}})(),l={},p=l.lib={},f=p.Base=(function(){return{extend:function(i){var u=h(this);return i&&u.mixIn(i),(!u.hasOwnProperty("init")||this.init===u.init)&&(u.init=function(){u.$super.init.apply(this,arguments)}),u.init.prototype=u,u.$super=this,u},create:function(){var i=this.extend();return i.init.apply(i,arguments),i},init:function(){},mixIn:function(i){for(var u in i)i.hasOwnProperty(u)&&(this[u]=i[u]);i.hasOwnProperty("toString")&&(this.toString=i.toString)},clone:function(){return this.init.prototype.extend(this)}}})(),g=p.WordArray=f.extend({init:function(i,u){i=this.words=i||[],u!=o?this.sigBytes=u:this.sigBytes=i.length*4},toString:function(i){return(i||L).stringify(this)},concat:function(i){var u=this.words,b=i.words,y=this.sigBytes,P=i.sigBytes;if(this.clamp(),y%4)for(var n=0;n<P;n++){var m=b[n>>>2]>>>24-n%4*8&255;u[y+n>>>2]|=m<<24-(y+n)%4*8}else for(var n=0;n<P;n+=4)u[y+n>>>2]=b[n>>>2];return this.sigBytes+=P,this},clamp:function(){var i=this.words,u=this.sigBytes;i[u>>>2]&=4294967295<<32-u%4*8,i.length=e.ceil(u/4)},clone:function(){var i=f.clone.call(this);return i.words=this.words.slice(0),i},random:function(i){for(var u=[],b=(function(r){var r=r,I=987654321,k=4294967295;return function(){I=36969*(I&65535)+(I>>16)&k,r=18e3*(r&65535)+(r>>16)&k;var S=(I<<16)+r&k;return S/=4294967296,S+=.5,S*(e.random()>.5?1:-1)}}),y=0,P;y<i;y+=4){var n=b((P||e.random())*4294967296);P=n()*987654071,u.push(n()*4294967296|0)}return new g.init(u,i)}}),v=l.enc={},L=v.Hex={stringify:function(i){for(var u=i.words,b=i.sigBytes,y=[],P=0;P<b;P++){var n=u[P>>>2]>>>24-P%4*8&255;y.push((n>>>4).toString(16)),y.push((n&15).toString(16))}return y.join("")},parse:function(i){for(var u=i.length,b=[],y=0;y<u;y+=2)b[y>>>3]|=parseInt(i.substr(y,2),16)<<24-y%8*4;return new g.init(b,u/2)}},w=v.Latin1={stringify:function(i){for(var u=i.words,b=i.sigBytes,y=[],P=0;P<b;P++){var n=u[P>>>2]>>>24-P%4*8&255;y.push(String.fromCharCode(n))}return y.join("")},parse:function(i){for(var u=i.length,b=[],y=0;y<u;y++)b[y>>>2]|=(i.charCodeAt(y)&255)<<24-y%4*8;return new g.init(b,u)}},C=v.Utf8={stringify:function(i){try{return decodeURIComponent(escape(w.stringify(i)))}catch{throw new Error("Malformed UTF-8 data")}},parse:function(i){return w.parse(unescape(encodeURIComponent(i)))}},T=p.BufferedBlockAlgorithm=f.extend({reset:function(){this._data=new g.init,this._nDataBytes=0},_append:function(i){typeof i=="string"&&(i=C.parse(i)),this._data.concat(i),this._nDataBytes+=i.sigBytes},_process:function(i){var u=this._data,b=u.words,y=u.sigBytes,P=this.blockSize,n=P*4,m=y/n;i?m=e.ceil(m):m=e.max((m|0)-this._minBufferSize,0);var r=m*P,I=e.min(r*4,y);if(r){for(var k=0;k<r;k+=P)this._doProcessBlock(b,k);var S=b.splice(0,r);u.sigBytes-=I}return new g.init(S,I)},clone:function(){var i=f.clone.call(this);return i._data=this._data.clone(),i},_minBufferSize:0}),_=p.Hasher=T.extend({cfg:f.extend(),init:function(i){this.cfg=this.cfg.extend(i),this.reset()},reset:function(){T.reset.call(this),this._doReset()},update:function(i){return this._append(i),this._process(),this},finalize:function(i){i&&this._append(i);var u=this._doFinalize();return u},blockSize:512/32,_createHelper:function(i){return function(u,b){return new i.init(b).finalize(u)}},_createHmacHelper:function(i){return function(u,b){return new R.HMAC.init(i,b).finalize(u)}}}),R=l.algo={};return l})(Math);return t})});var oe=D((F,re)=>{"use strict";(function(t,e){typeof F=="object"?re.exports=F=e(ne()):typeof define=="function"&&define.amd?define(["./core"],e):e(t.CryptoJS)})(F,function(t){return(function(){var e=t,o=e.lib,h=o.WordArray,l=o.Hasher,p=e.algo,f=[],g=p.SHA1=l.extend({_doReset:function(){this._hash=new h.init([1732584193,4023233417,2562383102,271733878,3285377520])},_doProcessBlock:function(v,L){for(var w=this._hash.words,C=w[0],T=w[1],_=w[2],R=w[3],i=w[4],u=0;u<80;u++){if(u<16)f[u]=v[L+u]|0;else{var b=f[u-3]^f[u-8]^f[u-14]^f[u-16];f[u]=b<<1|b>>>31}var y=(C<<5|C>>>27)+i+f[u];u<20?y+=(T&_|~T&R)+1518500249:u<40?y+=(T^_^R)+1859775393:u<60?y+=(T&_|T&R|_&R)-1894007588:y+=(T^_^R)-899497514,i=R,R=_,_=T<<30|T>>>2,T=C,C=y}w[0]=w[0]+C|0,w[1]=w[1]+T|0,w[2]=w[2]+_|0,w[3]=w[3]+R|0,w[4]=w[4]+i|0},_doFinalize:function(){var v=this._data,L=v.words,w=this._nDataBytes*8,C=v.sigBytes*8;return L[C>>>5]|=128<<24-C%32,L[(C+64>>>9<<4)+14]=Math.floor(w/4294967296),L[(C+64>>>9<<4)+15]=w,v.sigBytes=L.length*4,this._process(),this._hash},clone:function(){var v=l.clone.call(this);return v._hash=this._hash.clone(),v}});e.SHA1=l._createHelper(g),e.HmacSHA1=l._createHmacHelper(g)})(),t.SHA1})});var wt={};G(wt,{TrackKey:()=>V,comments:()=>O,name:()=>vt,reportTeaEvent:()=>j,version:()=>gt});var ue=Z(ee(),1),fe=Z(oe(),1);function A(){return window.appId||null}function U(){var o;let t="suda-csrf-token",e=document.cookie.split("; ");for(let h of e){let[l,p]=h.split("=");if(l===t)return decodeURIComponent(p)}return(o=window.csrfToken)!=null?o:null}function $(){let t=globalThis.CLIENT_BASE_PATH||"/";return/^\/app\/[^/]/.test(t)}function ie(){switch(globalThis.ENVIRONMENT){case"gray":return"PRE";case"online":return"ONLINE";default:return"BOE"}}function se(){return window.appEnv!=null?window.appEnv==="runtime":!0}function ae(){let t=navigator.userAgent,e=/(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(t),o=/iPad|Tab|Tablet/i.test(t)&&navigator.maxTouchPoints>1;return e||o}async function ce(){var h;let t=A();if(!t)return{code:1,msg:"appId is required",data:{}};let e=$()?`/app/${t}/__runtime__/api/v1/studio/lark/user_info`:`/spark/b/${t}/lark/user_info`;return await(await fetch(e,{headers:{"X-Suda-Csrf-Token":(h=U())!=null?h:""}})).json()}var V={VIEW:"aily_agent_artifact_page_view"},Ue="08a441",$e="42b91e";function de(t){let e=String(t);return(0,fe.default)(Ue+(0,ue.default)(e+$e)).toString()}var W=!1;async function We(){var p,f,g,v;let{data:t}=await ce(),{tenantID:e,userID:o}=t||{},h=o&&o!=="0"?de(o):void 0,l=e&&e!=="0"?de(e):void 0;(p=window.collectEvent)==null||p.call(window,"init",{app_id:788827,channel:"cn",disable_auto_pv:!1,enable_ab_test:!1,enable_debug:!1,enable_stay_duration:!0,reportTime:1e3}),(g=window.collectEvent)==null||g.call(window,"config",{user_unique_id:h,device_type:ae()?"mobile":"pc",evtParams:{open_from:(f=new URLSearchParams(window.location.search).get("open-from"))!=null?f:void 0,env:ie(),user_id:h,tenant_id:l}}),W=!0,(v=window.collectEvent)==null||v.call(window,"start")}async function j({trackKey:t,trackParams:e={}}){var o;try{W||(W=!0,await We()),(o=window.collectEvent)==null||o.call(window,t,e)}catch(h){console.error(h)}}function le(){return j({trackKey:V.VIEW,trackParams:{artifact_uid:A(),agent_id:"agent_miaoda",url:window.location.href}})}function pe(){if(typeof crypto!="undefined"&&crypto.getRandomValues){let e=new Uint8Array(8);return crypto.getRandomValues(e),Array.from(e).map(o=>o.toString(16).padStart(2,"0")).join("")}let t="";for(let e=0;e<16;e++)t+=Math.floor(Math.random()*16).toString(16);return t}var me="x_sdk_device_id";function Ve(){try{let t=localStorage.getItem(me);return t||(t=pe(),localStorage.setItem(me,t)),t}catch{return pe()}}function je(){let t=typeof navigator!="undefined"?navigator.userAgent:"";return t&&(/Android/i.test(t)&&/Mobile/i.test(t)||/iPhone|iPod/i.test(t)||/BlackBerry|IEMobile|Opera Mini/i.test(t))?"mobile":"desktop"}var ze="pageSessionID";function Je(){try{return new URLSearchParams(window.location.search).get(ze)||""}catch{return""}}function Xe(t={}){let e=t.pvId||Je();return{app_id:window.appId||"",tenant_id:window.tenantId||"",user_id:window.userId||"",did:Ve(),module:"app_web",app_env:"runtime",source_type:"user",device_type:je(),release_commit_id:window.__RELEASE_COMMIT_ID__||"",...e?{pv_id:e}:{}}}function he(t){let e=Math.round(t);if(!Number.isFinite(e))throw new RangeError(`toNanoString: \u975E\u6CD5\u65F6\u95F4\u6233 ${t}`);return typeof BigInt!="function"?e===0?"0":`${e}000000`:String(BigInt(e)*BigInt(1e6))}var Ke="1.0.2";function qe(t,e){let o=Xe(e),h=he(Date.now());return{metricsData:{resource:{attributes:{sdk_version:Ke,sdk_lang:"javascript",sdk_type:"client-frontend"}},metrics:[{name:"apaas_internal_metrics_pv_uv",description:"Count of page views",unit:"",scopeName:"apaas_internal_metrics_pv_uv",sum:{aggregationTemporality:1,isMonotonic:!0,dataPoints:t.map(l=>({attributes:{...o,url:l.url,path:l.path,referrer:l.referrer},startTimeUnixNano:he(l.timestampMs),timeUnixNano:h,asDouble:1}))}}]}}}function Ge(t,e,o={},h){if(e.length===0)return;let l;try{l=JSON.stringify(qe(e,h))}catch{return}try{fetch(t,{method:"POST",headers:{"Content-Type":"application/json","X-Suda-Csrf-Token":window.csrfToken||"",...o},body:l,keepalive:!0}).catch(()=>{})}catch{}}var z="__APAAS_PV_TRACKER_STARTED__";function Qe(){try{let t=window;return t[z]?!1:(t[z]=!0,!0)}catch{return!0}}function ge(){try{window[z]=!1}catch{}}var Ze=class ve{constructor(){this.started=!1,this.disposers=[],this.holdsPvReporting=!1,this.buffer=[]}static get instance(){return this._instance||(this._instance=new ve),this._instance}start(e){var o;if(!this.started&&Qe()){this.holdsPvReporting=!0,this.config=e,this.started=!0;try{this.listenRouteChanges(),this.registerLifecycleListeners();let h=(o=e.flushIntervalMs)!=null?o:1e4;this.flushTimer=setInterval(()=>this.flush(),h)}catch(h){throw this.started=!1,this.flushTimer&&(clearInterval(this.flushTimer),this.flushTimer=void 0),this.holdsPvReporting=!1,ge(),h}}}shutdown(){this.flush(),this.flushTimer&&(clearInterval(this.flushTimer),this.flushTimer=void 0),this.firstFlushTimer&&(clearTimeout(this.firstFlushTimer),this.firstFlushTimer=void 0),this.started=!1;for(let e of this.disposers.splice(0))try{e()}catch{}this.holdsPvReporting&&(this.holdsPvReporting=!1,ge())}pageKey(){let{origin:e,pathname:o,search:h}=window.location;return`${e}${o}${h}`}scheduleFirstFlush(){var e;let o=(e=this.config)==null?void 0:e.firstFlushDelayMs;o==null||this.firstFlushTimer||(this.firstFlushTimer=setTimeout(()=>this.flush(),o))}recordPv(){let e=this.pageKey();this.lastKey!==e&&(this.lastKey=e,this.buffer.push({url:window.location.href,path:window.location.pathname,referrer:document.referrer,timestampMs:Date.now()}),this.scheduleFirstFlush())}flush(){if(!this.config||this.buffer.length===0)return;let e=this.buffer.splice(0);Ge(this.config.collectorUrl,e,this.config.headers,{pvId:this.config.pvId})}listenRouteChanges(){this.recordPv();let e=()=>this.recordPv();window.addEventListener("popstate",e),this.disposers.push(()=>window.removeEventListener("popstate",e)),this.patchHistory("pushState"),this.patchHistory("replaceState")}patchHistory(e){let o=history[e],h=()=>this.recordPv();history[e]=function(...l){let p=o.apply(this,l);return h(),p},this.disposers.push(()=>{history[e]=o})}registerLifecycleListeners(){let e=()=>{document.visibilityState==="hidden"&&this.flush()};document.addEventListener("visibilitychange",e),this.disposers.push(()=>document.removeEventListener("visibilitychange",e));let o=()=>this.flush();window.addEventListener("pagehide",o),this.disposers.push(()=>window.removeEventListener("pagehide",o))}},we=Ze.instance;function ye(){var o;let t=(o=A())!=null?o:"",e=$()?`/app/${t}/__runtime__/api/v1/observability/metrics/collect`:`/spark/app/${t}/runtime/api/v1/observability/metrics/collect`;we.start({collectorUrl:e})}var Ye=/\bLark\//i;function _e(){var e,o,h,l;let t=window;return typeof((h=(o=(e=t.webkit)==null?void 0:e.messageHandlers)==null?void 0:o.invokeNative)==null?void 0:h.postMessage)=="function"||typeof((l=t.Lark_Bridge)==null?void 0:l.invokeNative)=="function"?!0:Ye.test(navigator.userAgent)}function be({messageIds:t,token:e,docType:o=113}){var g,v;if(t.length===0||!e)return!1;let h={apiName:"markMiaodaFeedMessagesRead",data:{__v2__:!0,messageIds:t.map(String),token:e,docType:o}},l=window,p=(v=(g=l.webkit)==null?void 0:g.messageHandlers)==null?void 0:v.invokeNative;if(p!=null&&p.postMessage)return p.postMessage(h),!0;let f=l.Lark_Bridge;return f!=null&&f.invokeNative?(f.invokeNative(JSON.stringify(h)),!0):!1}var et=113,tt="/app/",nt="/__runtime__/api/v1/devops/read_lark_messages";function rt(t){if(!t||typeof t!="object")return[];let{data:e}=t;return Array.isArray(e)?e.map(String):e&&Array.isArray(e.message_ids)?e.message_ids.map(String):[]}var Ie=!1;async function ot(t){var h;let e=await fetch(`${tt}${t}${nt}`,{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-Suda-Csrf-Token":(h=U())!=null?h:""}});if(!e.ok)return[];let o=await e.json();return rt(o)}async function Se(){if(Ie||!_e())return;Ie=!0;let t=A();if(t)try{let e=await ot(t);if(!e.length)return;be({messageIds:e,token:t,docType:et})}catch{}}function Ee(){let t="inspector-id";document.addEventListener("DOMContentLoaded",()=>{let e=window.Babel;if(!e||!e.registerPlugin)return;let o=null,h=()=>{let p={},f=0;return document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach(g=>{let v=g.getAttribute("src");if(v){let L=v.split("?")[0],w=L.split("/").pop()||L;p[w]=w in p?"":L}else{f++;let L=f===1?"Inline Babel script":`Inline Babel script (${f})`;p[L]=g.getAttribute("data-filename")||`inline-${f-1}`}}),p};e.availablePlugins&&delete e.availablePlugins[t],e.registerPlugin(t,({types:p})=>({visitor:{JSXOpeningElement(f,g){let v=f.node;if(v.name&&v.name.type==="JSXMemberExpression")return;for(let y=0;y<v.attributes.length;y++){let P=v.attributes[y];if(P.type==="JSXAttribute"&&P.name&&P.name.name==="data-inspector-id")return}let L=g.file&&g.file.opts&&g.file.opts.filename||"?";o===null&&(o=h());let w=L.split("?")[0],C=w.split("/").pop()||w,T=o[L]||o[C]||w.replace(/^\/?[a-z][a-z0-9+.-]*:\/{1,2}[^/]+/i,"").replace(/^\/+/,"")||L,_=v.loc&&v.loc.start,R=_?_.line:0,i=_?_.column+1:0,u=v.name&&v.name.type==="JSXIdentifier"?v.name.name:T,b=`jsx:${T}:${u}:${R}:${i}`;v.attributes.push(p.jsxAttribute(p.jsxIdentifier("data-inspector-id"),p.stringLiteral(b)))}}}));let l="";try{let p=document.getElementById("__srcmap");if(p&&p.textContent){let f=JSON.parse(p.textContent),g=f==null?void 0:f.file;typeof g=="string"&&(l=g)}}catch{}document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach((p,f)=>{let g=p.getAttribute("data-plugins")||"";if(g.indexOf(t)<0&&p.setAttribute("data-plugins",g?`${g},${t}`:t),!p.hasAttribute("data-filename")){let v=l?`${l}#inline-${f}`:`inline-${f}`;p.setAttribute("data-filename",p.getAttribute("src")||v)}})})}var O={};G(O,{destroy:()=>ut,init:()=>X,version:()=>dt});var it=new Set(["https://comment.feishuapp.cn","https://comment.aiforce.cloud","https://comment.doubaoapps.com","https://comment.feishu.link","https://comment.feishuapp.com","https://comment.doubaowork.link","https://comment.doubao.link"]);function H(t,e){try{let o=new URL(t.src,document.URL);return!t.isConnected||t.hasAttribute("srcdoc")||!(e?o.origin===e:it.has(o.origin))||o.username||o.password?void 0:o}catch{return}}function x(){try{let t=window.__miaodaCommentIframeOrigin__;if(!t)return;let e=new URL(t);return e.protocol==="https:"&&!e.username&&!e.password&&e.origin===t?t:void 0}catch{return}}var ke="ccm-comment-bootstrap",st=x();function Ce(){return(t,e,o)=>{let h=H(t,st);return h?new Promise((l,p)=>{var C;let f=()=>{clearTimeout(w),window.removeEventListener("message",L),o.removeEventListener("abort",v)},g=T=>{f(),p(T)},v=()=>g(new Error("Comment session destroyed")),L=T=>{let _=T.data;if(T.source!==t.contentWindow||T.origin!==h.origin||(_==null?void 0:_.channel)!==ke||_.version!==1||_.type!=="waiting"||_.bootstrapSource===void 0)return;if(typeof _.bootstrapSource!="string"||!_.bootstrapSource.length||_.bootstrapSource.length>65536||typeof _.bootstrapVersion!="string"||!/^\d+\.\d+\.\d+(?:-[a-zA-Z0-9]+(?:\.[a-zA-Z0-9]+)*)?$/.test(_.bootstrapVersion)||_.bootstrapVersion.length>64||typeof _.buildId!="string"||!_.buildId.length||_.buildId.length>128){g(new Error("Invalid comment bootstrap payload"));return}f();let R=window,i=R.CCMCommentBootstrap,u=document.createElement("script");e&&(u.nonce=e),u.textContent=_.bootstrapSource;try{R.CCMCommentBootstrap=void 0,document.head.appendChild(u);let b=R.CCMCommentBootstrap;if(!b||typeof b.init!="function"||b.version!==_.bootstrapVersion||b.buildId!==_.buildId)throw new Error("Comment bootstrap blocked or version/buildId mismatch");l(b)}catch(b){R.CCMCommentBootstrap=i,p(b)}finally{u.remove()}},w=setTimeout(()=>g(new Error("Comment bootstrap announcement timed out")),15e3);if(window.addEventListener("message",L),o.addEventListener("abort",v,{once:!0}),o.aborted){v();return}(C=t.contentWindow)==null||C.postMessage({channel:ke,version:1,type:"request-bootstrap"},h.origin)}):Promise.reject(new Error("Untrusted comment iframe"))}}function Pe(t){let e;function o(){e==null||e.session.destroy()}function h(l){let{iframe:p}=l;if(!(p instanceof HTMLIFrameElement))throw new Error("A comment iframe is required");if((e==null?void 0:e.iframe)===p)return e.session;o();let f=new AbortController,g,v=new Promise((C,T)=>{let _=()=>{i(),C()},R=()=>{i(),T(new Error("Comment session destroyed"))},i=()=>{document.removeEventListener("DOMContentLoaded",_),f.signal.removeEventListener("abort",R)};f.signal.addEventListener("abort",R,{once:!0}),document.readyState==="loading"?document.addEventListener("DOMContentLoaded",_,{once:!0}):_()}).then(async()=>{if(f.signal.aborted)throw new Error("Comment session destroyed");let C=await t(l,f.signal);if(g=C,f.signal.aborted)throw C.destroy(),new Error("Comment session destroyed");return C.ready}),L=C=>{C.persisted||w.destroy()},w={ready:v,destroy(){f.abort(),g==null||g.destroy(),window.removeEventListener("pagehide",L),(e==null?void 0:e.session)===w&&(e=void 0)}};return e={iframe:p,session:w},window.addEventListener("pagehide",L),v.catch(()=>w.destroy()),w}return{init:h,destroy:o}}var at=document.currentScript instanceof HTMLScriptElement?document.currentScript.nonce:void 0,Te="__miaodaCommentRuntime__",Re=window,ct=Ce(),Le,J=(Le=Re[Te])!=null?Le:Pe(async(t,e)=>{let o=await ct(t.iframe,t.nonce,e);if(e.aborted)throw new Error("Comment session destroyed");return o.init(t)});Re[Te]=J;var dt="alpha.20261125112151";function X({iframe:t,nonce:e=at}){return J.init({iframe:t,nonce:e})}var ut=J.destroy;function Ae(){let t=()=>{let e=document.getElementById("miaoda-html-comment");if(e instanceof HTMLIFrameElement)try{X({iframe:e}).ready.catch(o=>{console.warn("[MiaodaComments] initialization failed",o)})}catch(o){console.warn("[MiaodaComments] initialization failed",o)}};document.readyState==="loading"?document.addEventListener("DOMContentLoaded",t,{once:!0}):t()}var ft=/^[MmLlHhVvCcSsQqTtAaZz0-9.,\- ]+$/,lt=/^app_[a-zA-Z0-9]+$/;function Me(t){return typeof t=="string"&&lt.test(t)?t:""}function pt(t,e){try{let o=new URL(String(t)),h=e?"https://accounts.doubao.com":"https://open.feishu.cn",l=e?"/authorize":"/open-apis/authen/v1/authorize";return o.protocol==="https:"&&!o.username&&!o.password&&o.origin===h&&o.pathname===l?o.href:""}catch{return""}}function mt(t){if(!t||typeof t!="object")return!1;let e=t;return[e.top,e.right,e.bottom,e.left].every(o=>typeof o=="number"&&Number.isFinite(o)&&o>=0)}function ht(t,e={}){var m,r,I,k;let o=H(t,e.trustedOrigin);if(!o)return()=>{};let h=(m=e.location)!=null?m:window.location,l=(r=e.fetch)!=null?r:window.fetch.bind(window),p=(I=e.navigate)!=null?I:(S=>window.location.assign(S)),f=Me((k=e.appId)!=null?k:window.appId),g=document.documentElement,v=g.style.getPropertyValue("overflow"),L=g.style.getPropertyPriority("overflow"),w=!1,C=!1,T=!1,_=!1,R=()=>{var S;(S=t.contentWindow)==null||S.postMessage({type:"ccm-share-init",pageUrl:h.href},o.origin)},i=S=>{S&&!w?(w=!0,g.style.setProperty("overflow","hidden")):!S&&w&&(w=!1,v?g.style.setProperty("overflow",v,L):g.style.removeProperty("overflow"))},u=async()=>{var s;if(C||!f)return;let S=h.hostname.toLowerCase(),E=S.endsWith(".doubao.link"),c=S.endsWith(".feishu.link");if(!(!E&&!c)){C=!0;try{let d=E?`${o.origin}/iframe/login?app_id=${encodeURIComponent(f)}&redirect_uri=${encodeURIComponent(h.href)}`:`/app/${encodeURIComponent(f)}/__runtime__/api/v1/account/login/url?acceptedPolicy=true&redirectURI=${encodeURIComponent(h.href)}`,a=await l(d,{credentials:"include",cache:"no-store"});if(!a.ok)throw new Error("LOGIN_URL_REQUEST_FAILED");let K=await a.json(),q=pt(K.status_code==="0"?(s=K.data)==null?void 0:s.loginURL:void 0,E);if(!q)throw new Error("INVALID_LOGIN_URL");p(q)}catch{C=!1}}},b=()=>{T||!f||(T=!0,p(`/app/${encodeURIComponent(f)}/runtime/page/logout?redirect=${encodeURIComponent(h.href)}`))},y=S=>{if(S.source!==t.contentWindow||S.origin!==o.origin)return;let E=S.data||{};if(E.version===1&&E.type==="ccm-share-login"){u();return}if(E.version===1&&E.type==="ccm-share-logout"){b();return}if(E.type==="ccm-share-ready"){R();return}if(E.type==="ccm-share-clip"){if(E.mode==="none")t.style.clipPath="none";else if(E.mode==="inset"&&mt(E.rect)){let{top:c,right:s,bottom:d,left:a}=E.rect;t.style.clipPath=`inset(${c}px ${s}px ${d}px ${a}px)`}else E.mode==="path"&&typeof E.path=="string"&&ft.test(E.path)&&(t.style.clipPath=`path("${E.path}")`);return}E.type==="ccm-share-scroll-lock"&&typeof E.locked=="boolean"&&i(E.locked)},P=()=>{_||(_=!0,t.removeEventListener("load",R),window.removeEventListener("message",y),window.removeEventListener("pagehide",n),i(!1))},n=S=>{S.persisted||P()};return t.addEventListener("load",R),window.addEventListener("message",y),window.addEventListener("pagehide",n),R(),P}function Be(t={}){let e=Me(window.appId),o=x();if(!e||!o)return()=>{};let h=!1,l=()=>{},p=()=>{if(h)return;let f=document.getElementById("miaoda-html-comment");f instanceof HTMLIFrameElement&&(l=ht(f,{...t,appId:e,trustedOrigin:o}))};return document.readyState==="loading"?document.addEventListener("DOMContentLoaded",p,{once:!0}):p(),()=>{h=!0,document.removeEventListener("DOMContentLoaded",p),l()}}var gt="alpha.20261125112151",vt="@lark-apaas/miaoda-coding-sdk";Ee();Be();se()&&(le(),ye());Se();Ae();return De(wt);})();
+</script><meta property="og:title" content="邀请函"><meta property="og:image" content="https://lf3-static.bytednsdoc.com/obj/eden-cn/ylcylz_fsph_ryhs/ljhwZthlaukjlkulzlp/feisuda/avatar/1.svg"><link rel="icon" href="https://lf3-static.bytednsdoc.com/obj/eden-cn/ylcylz_fsph_ryhs/ljhwZthlaukjlkulzlp/feisuda/avatar/1.svg"><script type="application/json" id="__srcmap">{"gen":"475ea725","file":"index.html","entries":[{"id":"html:475ea725:0","tag":"html","openStart":16,"attrEnd":34,"openEnd":35,"textRuns":[[35,36],[33044,33045],[65057,65058]],"parentId":null,"childIds":["html:475ea725:1","html:475ea725:6"],"line":2,"column":1,"closeStart":65058,"closeEnd":65065},{"id":"html:475ea725:1","tag":"head","openStart":36,"attrEnd":41,"openEnd":42,"textRuns":[[42,43],[65,66],[171,172],[215,216],[270,271],[326,327],[33036,33037]],"parentId":"html:475ea725:0","childIds":["html:475ea725:2","html:475ea725:3","html:475ea725:4","html:475ea725:5"],"line":3,"column":1,"closeStart":33037,"closeEnd":33044},{"id":"html:475ea725:2","tag":"meta","openStart":43,"attrEnd":64,"openEnd":65,"textRuns":[],"parentId":"html:475ea725:1","childIds":[],"line":4,"column":1,"closeEnd":65},{"id":"html:475ea725:3","tag":"meta","openStart":66,"attrEnd":170,"openEnd":171,"textRuns":[],"parentId":"html:475ea725:1","childIds":[],"line":5,"column":1,"closeEnd":171},{"id":"html:475ea725:4","tag":"meta","openStart":172,"attrEnd":214,"openEnd":215,"textRuns":[],"parentId":"html:475ea725:1","childIds":[],"line":6,"column":1,"closeEnd":215},{"id":"html:475ea725:5","tag":"link","openStart":271,"attrEnd":325,"openEnd":326,"textRuns":[],"parentId":"html:475ea725:1","childIds":[],"line":8,"column":1,"closeEnd":326},{"id":"html:475ea725:6","tag":"body","openStart":33045,"attrEnd":33050,"openEnd":33051,"textRuns":[[33051,33053],[33155,33156],[33547,33549],[33795,33797],[33934,33936],[44341,44343],[44400,44401],[44852,44854],[65049,65050]],"parentId":"html:475ea725:0","childIds":["html:475ea725:7","html:475ea725:16","html:475ea725:25","html:475ea725:28","html:475ea725:215"],"line":703,"column":1,"closeStart":65050,"closeEnd":65057},{"id":"html:475ea725:7","tag":"div","openStart":33156,"attrEnd":33191,"openEnd":33192,"textRuns":[[33192,33195],[33280,33283],[33364,33367],[33451,33454],[33540,33541]],"parentId":"html:475ea725:6","childIds":["html:475ea725:8","html:475ea725:9","html:475ea725:10","html:475ea725:11","html:475ea725:12","html:475ea725:13","html:475ea725:14","html:475ea725:15"],"line":706,"column":1,"closeStart":33541,"closeEnd":33547},{"id":"html:475ea725:8","tag":"img","openStart":33195,"attrEnd":33234,"openEnd":33235,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":707,"column":3,"closeEnd":33235},{"id":"html:475ea725:9","tag":"img","openStart":33235,"attrEnd":33279,"openEnd":33280,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":707,"column":43,"closeEnd":33280},{"id":"html:475ea725:10","tag":"img","openStart":33283,"attrEnd":33322,"openEnd":33323,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":708,"column":3,"closeEnd":33323},{"id":"html:475ea725:11","tag":"img","openStart":33323,"attrEnd":33363,"openEnd":33364,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":708,"column":43,"closeEnd":33364},{"id":"html:475ea725:12","tag":"img","openStart":33367,"attrEnd":33407,"openEnd":33408,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":709,"column":3,"closeEnd":33408},{"id":"html:475ea725:13","tag":"img","openStart":33408,"attrEnd":33450,"openEnd":33451,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":709,"column":44,"closeEnd":33451},{"id":"html:475ea725:14","tag":"img","openStart":33454,"attrEnd":33496,"openEnd":33497,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":710,"column":3,"closeEnd":33497},{"id":"html:475ea725:15","tag":"img","openStart":33497,"attrEnd":33539,"openEnd":33540,"textRuns":[],"parentId":"html:475ea725:7","childIds":[],"line":710,"column":46,"closeEnd":33540},{"id":"html:475ea725:16","tag":"div","openStart":33549,"attrEnd":33564,"openEnd":33565,"textRuns":[[33565,33568],[33596,33599],[33627,33630],[33658,33661],[33722,33725],[33757,33760],[33788,33789]],"parentId":"html:475ea725:6","childIds":["html:475ea725:17","html:475ea725:18","html:475ea725:19","html:475ea725:20","html:475ea725:23","html:475ea725:24"],"line":713,"column":1,"closeStart":33789,"closeEnd":33795},{"id":"html:475ea725:17","tag":"div","openStart":33568,"attrEnd":33589,"openEnd":33590,"textRuns":[],"parentId":"html:475ea725:16","childIds":[],"line":714,"column":3,"closeStart":33590,"closeEnd":33596},{"id":"html:475ea725:18","tag":"div","openStart":33599,"attrEnd":33620,"openEnd":33621,"textRuns":[],"parentId":"html:475ea725:16","childIds":[],"line":715,"column":3,"closeStart":33621,"closeEnd":33627},{"id":"html:475ea725:19","tag":"div","openStart":33630,"attrEnd":33651,"openEnd":33652,"textRuns":[],"parentId":"html:475ea725:16","childIds":[],"line":716,"column":3,"closeStart":33652,"closeEnd":33658},{"id":"html:475ea725:20","tag":"div","openStart":33661,"attrEnd":33701,"openEnd":33702,"textRuns":[],"parentId":"html:475ea725:16","childIds":["html:475ea725:21","html:475ea725:22"],"line":717,"column":3,"closeStart":33716,"closeEnd":33722},{"id":"html:475ea725:21","tag":"i","openStart":33702,"attrEnd":33704,"openEnd":33705,"textRuns":[],"parentId":"html:475ea725:20","childIds":[],"line":717,"column":44,"closeStart":33705,"closeEnd":33709},{"id":"html:475ea725:22","tag":"i","openStart":33709,"attrEnd":33711,"openEnd":33712,"textRuns":[],"parentId":"html:475ea725:20","childIds":[],"line":717,"column":51,"closeStart":33712,"closeEnd":33716},{"id":"html:475ea725:23","tag":"div","openStart":33725,"attrEnd":33750,"openEnd":33751,"textRuns":[],"parentId":"html:475ea725:16","childIds":[],"line":718,"column":3,"closeStart":33751,"closeEnd":33757},{"id":"html:475ea725:24","tag":"div","openStart":33760,"attrEnd":33781,"openEnd":33782,"textRuns":[],"parentId":"html:475ea725:16","childIds":[],"line":719,"column":3,"closeStart":33782,"closeEnd":33788},{"id":"html:475ea725:25","tag":"div","openStart":33797,"attrEnd":33845,"openEnd":33846,"textRuns":[[33846,33849],[33880,33883],[33927,33928]],"parentId":"html:475ea725:6","childIds":["html:475ea725:26","html:475ea725:27"],"line":722,"column":1,"closeStart":33928,"closeEnd":33934},{"id":"html:475ea725:26","tag":"div","openStart":33849,"attrEnd":33873,"openEnd":33874,"textRuns":[],"parentId":"html:475ea725:25","childIds":[],"line":723,"column":3,"closeStart":33874,"closeEnd":33880},{"id":"html:475ea725:27","tag":"div","openStart":33883,"attrEnd":33920,"openEnd":33921,"textRuns":[],"parentId":"html:475ea725:25","childIds":[],"line":724,"column":3,"closeStart":33921,"closeEnd":33927},{"id":"html:475ea725:28","tag":"div","openStart":33936,"attrEnd":33954,"openEnd":33955,"textRuns":[[33955,33958],[34128,34131],[34178,34182],[44334,44335]],"parentId":"html:475ea725:6","childIds":["html:475ea725:29","html:475ea725:32","html:475ea725:34"],"line":727,"column":1,"closeStart":44335,"closeEnd":44341},{"id":"html:475ea725:29","tag":"div","openStart":33958,"attrEnd":33974,"openEnd":33975,"textRuns":[[33975,33980],[34038,34043],[34119,34122]],"parentId":"html:475ea725:28","childIds":["html:475ea725:30","html:475ea725:31"],"line":728,"column":3,"closeStart":34122,"closeEnd":34128},{"id":"html:475ea725:30","tag":"span","openStart":33980,"attrEnd":34003,"openEnd":34004,"textRuns":[[34004,34031]],"parentId":"html:475ea725:29","childIds":[],"line":729,"column":5,"closeStart":34031,"closeEnd":34038},{"id":"html:475ea725:31","tag":"button","openStart":34043,"attrEnd":34097,"openEnd":34098,"textRuns":[[34098,34110]],"parentId":"html:475ea725:29","childIds":[],"line":730,"column":5,"closeStart":34110,"closeEnd":34119},{"id":"html:475ea725:32","tag":"div","openStart":34131,"attrEnd":34152,"openEnd":34153,"textRuns":[],"parentId":"html:475ea725:28","childIds":["html:475ea725:33"],"line":732,"column":3,"closeStart":34172,"closeEnd":34178},{"id":"html:475ea725:33","tag":"i","openStart":34153,"attrEnd":34167,"openEnd":34168,"textRuns":[],"parentId":"html:475ea725:32","childIds":[],"line":732,"column":25,"closeStart":34168,"closeEnd":34172},{"id":"html:475ea725:34","tag":"main","openStart":34182,"attrEnd":34187,"openEnd":34188,"textRuns":[[34188,34193],[34247,34252],[36673,36679],[36736,36741],[37860,37866],[37920,37925],[38824,38830],[38884,38889],[39701,39707],[39767,39772],[40564,40570],[40624,40629],[40974,40980],[41034,41039],[42106,42112],[42166,42171],[42560,42566],[42640,42645],[44324,44327]],"parentId":"html:475ea725:28","childIds":["html:475ea725:35","html:475ea725:80","html:475ea725:103","html:475ea725:117","html:475ea725:129","html:475ea725:148","html:475ea725:154","html:475ea725:172","html:475ea725:181"],"line":734,"column":3,"closeStart":44327,"closeEnd":44334},{"id":"html:475ea725:35","tag":"section","openStart":34252,"attrEnd":34300,"openEnd":34301,"textRuns":[[34301,34308],[36658,36663]],"parentId":"html:475ea725:34","childIds":["html:475ea725:36"],"line":736,"column":5,"closeStart":36663,"closeEnd":36673},{"id":"html:475ea725:36","tag":"div","openStart":34308,"attrEnd":34332,"openEnd":34333,"textRuns":[[34333,34342],[34437,34447],[36340,36350],[36433,36442],[36514,36524],[36645,36652]],"parentId":"html:475ea725:35","childIds":["html:475ea725:37","html:475ea725:40","html:475ea725:72","html:475ea725:73","html:475ea725:74"],"line":737,"column":7,"closeStart":36652,"closeEnd":36658},{"id":"html:475ea725:37","tag":"div","openStart":34342,"attrEnd":34358,"openEnd":34359,"textRuns":[],"parentId":"html:475ea725:36","childIds":["html:475ea725:38","html:475ea725:39"],"line":738,"column":9,"closeStart":34431,"closeEnd":34437},{"id":"html:475ea725:38","tag":"span","openStart":34359,"attrEnd":34380,"openEnd":34381,"textRuns":[[34381,34387]],"parentId":"html:475ea725:37","childIds":[],"line":738,"column":26,"closeStart":34387,"closeEnd":34394},{"id":"html:475ea725:39","tag":"span","openStart":34394,"attrEnd":34417,"openEnd":34418,"textRuns":[[34418,34424]],"parentId":"html:475ea725:37","childIds":[],"line":738,"column":61,"closeStart":34424,"closeEnd":34431},{"id":"html:475ea725:40","tag":"div","openStart":34447,"attrEnd":34468,"openEnd":34469,"textRuns":[[34469,34480],[36325,36334]],"parentId":"html:475ea725:36","childIds":["html:475ea725:41"],"line":740,"column":9,"closeStart":36334,"closeEnd":36340},{"id":"html:475ea725:41","tag":"div","openStart":34480,"attrEnd":34575,"openEnd":34576,"textRuns":[[34576,34589],[34618,34632],[34893,34907],[34936,34950],[35325,35339],[35368,35382],[36239,36253],[36308,36319]],"parentId":"html:475ea725:40","childIds":["html:475ea725:42","html:475ea725:43","html:475ea725:47","html:475ea725:48","html:475ea725:60","html:475ea725:61","html:475ea725:70"],"line":741,"column":11,"closeStart":36319,"closeEnd":36325},{"id":"html:475ea725:42","tag":"div","openStart":34589,"attrEnd":34611,"openEnd":34612,"textRuns":[],"parentId":"html:475ea725:41","childIds":[],"line":742,"column":13,"closeStart":34612,"closeEnd":34618},{"id":"html:475ea725:43","tag":"div","openStart":34632,"attrEnd":34674,"openEnd":34675,"textRuns":[[34675,34690],[34743,34758],[34813,34828],[34874,34887]],"parentId":"html:475ea725:41","childIds":["html:475ea725:44","html:475ea725:45","html:475ea725:46"],"line":744,"column":13,"closeStart":34887,"closeEnd":34893},{"id":"html:475ea725:44","tag":"span","openStart":34690,"attrEnd":34714,"openEnd":34715,"textRuns":[[34715,34736]],"parentId":"html:475ea725:43","childIds":[],"line":745,"column":15,"closeStart":34736,"closeEnd":34743},{"id":"html:475ea725:45","tag":"img","openStart":34758,"attrEnd":34812,"openEnd":34813,"textRuns":[],"parentId":"html:475ea725:43","childIds":[],"line":746,"column":15,"closeEnd":34813},{"id":"html:475ea725:46","tag":"span","openStart":34828,"attrEnd":34853,"openEnd":34854,"textRuns":[[34854,34867]],"parentId":"html:475ea725:43","childIds":[],"line":747,"column":15,"closeStart":34867,"closeEnd":34874},{"id":"html:475ea725:47","tag":"div","openStart":34907,"attrEnd":34929,"openEnd":34930,"textRuns":[],"parentId":"html:475ea725:41","childIds":[],"line":750,"column":13,"closeStart":34930,"closeEnd":34936},{"id":"html:475ea725:48","tag":"div","openStart":34950,"attrEnd":34973,"openEnd":34974,"textRuns":[[34974,34989],[35065,35080],[35306,35319]],"parentId":"html:475ea725:41","childIds":["html:475ea725:49","html:475ea725:50"],"line":752,"column":13,"closeStart":35319,"closeEnd":35325},{"id":"html:475ea725:49","tag":"img","openStart":34989,"attrEnd":35064,"openEnd":35065,"textRuns":[],"parentId":"html:475ea725:48","childIds":[],"line":753,"column":15,"closeEnd":35065},{"id":"html:475ea725:50","tag":"dl","openStart":35080,"attrEnd":35101,"openEnd":35102,"textRuns":[[35102,35119],[35168,35185],[35225,35242],[35286,35301]],"parentId":"html:475ea725:48","childIds":["html:475ea725:51","html:475ea725:54","html:475ea725:57"],"line":754,"column":15,"closeStart":35301,"closeEnd":35306},{"id":"html:475ea725:51","tag":"div","openStart":35119,"attrEnd":35123,"openEnd":35124,"textRuns":[],"parentId":"html:475ea725:50","childIds":["html:475ea725:52","html:475ea725:53"],"line":755,"column":17,"closeStart":35162,"closeEnd":35168},{"id":"html:475ea725:52","tag":"dt","openStart":35124,"attrEnd":35127,"openEnd":35128,"textRuns":[[35128,35130]],"parentId":"html:475ea725:51","childIds":[],"line":755,"column":22,"closeStart":35130,"closeEnd":35135},{"id":"html:475ea725:53","tag":"dd","openStart":35135,"attrEnd":35138,"openEnd":35139,"textRuns":[[35139,35157]],"parentId":"html:475ea725:51","childIds":[],"line":755,"column":33,"closeStart":35157,"closeEnd":35162},{"id":"html:475ea725:54","tag":"div","openStart":35185,"attrEnd":35189,"openEnd":35190,"textRuns":[],"parentId":"html:475ea725:50","childIds":["html:475ea725:55","html:475ea725:56"],"line":756,"column":17,"closeStart":35219,"closeEnd":35225},{"id":"html:475ea725:55","tag":"dt","openStart":35190,"attrEnd":35193,"openEnd":35194,"textRuns":[[35194,35202]],"parentId":"html:475ea725:54","childIds":[],"line":756,"column":22,"closeStart":35202,"closeEnd":35207},{"id":"html:475ea725:56","tag":"dd","openStart":35207,"attrEnd":35210,"openEnd":35211,"textRuns":[[35211,35214]],"parentId":"html:475ea725:54","childIds":[],"line":756,"column":39,"closeStart":35214,"closeEnd":35219},{"id":"html:475ea725:57","tag":"div","openStart":35242,"attrEnd":35246,"openEnd":35247,"textRuns":[],"parentId":"html:475ea725:50","childIds":["html:475ea725:58","html:475ea725:59"],"line":757,"column":17,"closeStart":35280,"closeEnd":35286},{"id":"html:475ea725:58","tag":"dt","openStart":35247,"attrEnd":35250,"openEnd":35251,"textRuns":[[35251,35257]],"parentId":"html:475ea725:57","childIds":[],"line":757,"column":22,"closeStart":35257,"closeEnd":35262},{"id":"html:475ea725:59","tag":"dd","openStart":35262,"attrEnd":35265,"openEnd":35266,"textRuns":[[35266,35275]],"parentId":"html:475ea725:57","childIds":[],"line":757,"column":37,"closeStart":35275,"closeEnd":35280},{"id":"html:475ea725:60","tag":"div","openStart":35339,"attrEnd":35361,"openEnd":35362,"textRuns":[],"parentId":"html:475ea725:41","childIds":[],"line":761,"column":13,"closeStart":35362,"closeEnd":35368},{"id":"html:475ea725:61","tag":"div","openStart":35382,"attrEnd":35404,"openEnd":35405,"textRuns":[[35405,35420],[36220,36233]],"parentId":"html:475ea725:41","childIds":["html:475ea725:62"],"line":763,"column":13,"closeStart":36233,"closeEnd":36239},{"id":"html:475ea725:62","tag":"svg","openStart":35420,"attrEnd":35463,"openEnd":35464,"textRuns":[[35464,35481],[35655,35672]],"parentId":"html:475ea725:61","childIds":["html:475ea725:63","html:475ea725:65"],"line":764,"column":15,"closeStart":36214,"closeEnd":36220},{"id":"html:475ea725:63","tag":"g","openStart":35481,"attrEnd":35568,"openEnd":35569,"textRuns":[[35569,35588]],"parentId":"html:475ea725:62","childIds":["html:475ea725:64"],"line":765,"column":17,"closeStart":35651,"closeEnd":35655},{"id":"html:475ea725:64","tag":"path","openStart":35588,"attrEnd":35632,"openEnd":35634,"textRuns":[[35634,35651]],"parentId":"html:475ea725:63","childIds":[],"line":766,"column":19},{"id":"html:475ea725:65","tag":"rect","openStart":35672,"attrEnd":35784,"openEnd":35786,"textRuns":[[35786,35803]],"parentId":"html:475ea725:62","childIds":["html:475ea725:66"],"line":768,"column":17},{"id":"html:475ea725:66","tag":"rect","openStart":35803,"attrEnd":35914,"openEnd":35916,"textRuns":[[35916,35933]],"parentId":"html:475ea725:65","childIds":["html:475ea725:67"],"line":769,"column":17},{"id":"html:475ea725:67","tag":"rect","openStart":35933,"attrEnd":36012,"openEnd":36014,"textRuns":[[36014,36031],[36199,36214]],"parentId":"html:475ea725:66","childIds":["html:475ea725:68"],"line":770,"column":17},{"id":"html:475ea725:68","tag":"g","openStart":36031,"attrEnd":36082,"openEnd":36083,"textRuns":[[36083,36102]],"parentId":"html:475ea725:67","childIds":["html:475ea725:69"],"line":771,"column":17,"closeStart":36195,"closeEnd":36199},{"id":"html:475ea725:69","tag":"path","openStart":36102,"attrEnd":36176,"openEnd":36178,"textRuns":[[36178,36195]],"parentId":"html:475ea725:68","childIds":[],"line":772,"column":19},{"id":"html:475ea725:70","tag":"div","openStart":36253,"attrEnd":36294,"openEnd":36295,"textRuns":[],"parentId":"html:475ea725:41","childIds":["html:475ea725:71"],"line":777,"column":13,"closeStart":36302,"closeEnd":36308},{"id":"html:475ea725:71","tag":"i","openStart":36295,"attrEnd":36297,"openEnd":36298,"textRuns":[],"parentId":"html:475ea725:70","childIds":[],"line":777,"column":55,"closeStart":36298,"closeEnd":36302},{"id":"html:475ea725:72","tag":"p","openStart":36350,"attrEnd":36383,"openEnd":36384,"textRuns":[[36384,36429]],"parentId":"html:475ea725:36","childIds":[],"line":781,"column":9,"closeStart":36429,"closeEnd":36433},{"id":"html:475ea725:73","tag":"button","openStart":36442,"attrEnd":36492,"openEnd":36493,"textRuns":[[36493,36505]],"parentId":"html:475ea725:36","childIds":[],"line":782,"column":9,"closeStart":36505,"closeEnd":36514},{"id":"html:475ea725:74","tag":"div","openStart":36524,"attrEnd":36541,"openEnd":36542,"textRuns":[[36542,36553],[36630,36639]],"parentId":"html:475ea725:36","childIds":["html:475ea725:75","html:475ea725:76","html:475ea725:77","html:475ea725:78","html:475ea725:79"],"line":784,"column":9,"closeStart":36639,"closeEnd":36645},{"id":"html:475ea725:75","tag":"span","openStart":36553,"attrEnd":36558,"openEnd":36559,"textRuns":[[36559,36569]],"parentId":"html:475ea725:74","childIds":[],"line":785,"column":11,"closeStart":36569,"closeEnd":36576},{"id":"html:475ea725:76","tag":"i","openStart":36576,"attrEnd":36578,"openEnd":36579,"textRuns":[],"parentId":"html:475ea725:74","childIds":[],"line":785,"column":34,"closeStart":36579,"closeEnd":36583},{"id":"html:475ea725:77","tag":"span","openStart":36583,"attrEnd":36588,"openEnd":36589,"textRuns":[[36589,36594]],"parentId":"html:475ea725:74","childIds":[],"line":785,"column":41,"closeStart":36594,"closeEnd":36601},{"id":"html:475ea725:78","tag":"i","openStart":36601,"attrEnd":36603,"openEnd":36604,"textRuns":[],"parentId":"html:475ea725:74","childIds":[],"line":785,"column":59,"closeStart":36604,"closeEnd":36608},{"id":"html:475ea725:79","tag":"span","openStart":36608,"attrEnd":36613,"openEnd":36614,"textRuns":[[36614,36623]],"parentId":"html:475ea725:74","childIds":[],"line":785,"column":66,"closeStart":36623,"closeEnd":36630},{"id":"html:475ea725:80","tag":"section","openStart":36741,"attrEnd":36773,"openEnd":36774,"textRuns":[[36774,36781],[37845,37850]],"parentId":"html:475ea725:34","childIds":["html:475ea725:81"],"line":791,"column":5,"closeStart":37850,"closeEnd":37860},{"id":"html:475ea725:81","tag":"div","openStart":36781,"attrEnd":36801,"openEnd":36802,"textRuns":[[36802,36811],[37418,37428],[37615,37625],[37832,37839]],"parentId":"html:475ea725:80","childIds":["html:475ea725:82","html:475ea725:96","html:475ea725:100"],"line":792,"column":7,"closeStart":37839,"closeEnd":37845},{"id":"html:475ea725:82","tag":"div","openStart":36811,"attrEnd":36828,"openEnd":36829,"textRuns":[[36829,36840],[36916,36927],[37403,37412]],"parentId":"html:475ea725:81","childIds":["html:475ea725:83","html:475ea725:88"],"line":793,"column":9,"closeStart":37412,"closeEnd":37418},{"id":"html:475ea725:83","tag":"div","openStart":36840,"attrEnd":36862,"openEnd":36863,"textRuns":[],"parentId":"html:475ea725:82","childIds":["html:475ea725:84","html:475ea725:85","html:475ea725:86","html:475ea725:87"],"line":794,"column":11,"closeStart":36910,"closeEnd":36916},{"id":"html:475ea725:84","tag":"i","openStart":36863,"attrEnd":36865,"openEnd":36866,"textRuns":[],"parentId":"html:475ea725:83","childIds":[],"line":794,"column":34,"closeStart":36866,"closeEnd":36870},{"id":"html:475ea725:85","tag":"i","openStart":36870,"attrEnd":36872,"openEnd":36873,"textRuns":[],"parentId":"html:475ea725:83","childIds":[],"line":794,"column":41,"closeStart":36873,"closeEnd":36877},{"id":"html:475ea725:86","tag":"i","openStart":36877,"attrEnd":36879,"openEnd":36880,"textRuns":[],"parentId":"html:475ea725:83","childIds":[],"line":794,"column":48,"closeStart":36880,"closeEnd":36884},{"id":"html:475ea725:87","tag":"span","openStart":36884,"attrEnd":36889,"openEnd":36890,"textRuns":[[36890,36903]],"parentId":"html:475ea725:83","childIds":[],"line":794,"column":55,"closeStart":36903,"closeEnd":36910},{"id":"html:475ea725:88","tag":"div","openStart":36927,"attrEnd":36950,"openEnd":36951,"textRuns":[[36951,36964],[37010,37023],[37065,37079],[37197,37211],[37259,37272],[37386,37397]],"parentId":"html:475ea725:82","childIds":["html:475ea725:89","html:475ea725:90","html:475ea725:91","html:475ea725:93","html:475ea725:94"],"line":795,"column":11,"closeStart":37397,"closeEnd":37403},{"id":"html:475ea725:89","tag":"p","openStart":36964,"attrEnd":36983,"openEnd":36984,"textRuns":[[36984,37006]],"parentId":"html:475ea725:88","childIds":[],"line":796,"column":13,"closeStart":37006,"closeEnd":37010},{"id":"html:475ea725:90","tag":"p","openStart":37023,"attrEnd":37042,"openEnd":37043,"textRuns":[[37043,37061]],"parentId":"html:475ea725:88","childIds":[],"line":797,"column":13,"closeStart":37061,"closeEnd":37065},{"id":"html:475ea725:91","tag":"div","openStart":37079,"attrEnd":37099,"openEnd":37100,"textRuns":[[37100,37115],[37178,37191]],"parentId":"html:475ea725:88","childIds":["html:475ea725:92"],"line":799,"column":13,"closeStart":37191,"closeEnd":37197},{"id":"html:475ea725:92","tag":"img","openStart":37115,"attrEnd":37177,"openEnd":37178,"textRuns":[],"parentId":"html:475ea725:91","childIds":[],"line":800,"column":15,"closeEnd":37178},{"id":"html:475ea725:93","tag":"p","openStart":37211,"attrEnd":37230,"openEnd":37231,"textRuns":[[37231,37255]],"parentId":"html:475ea725:88","childIds":[],"line":803,"column":13,"closeStart":37255,"closeEnd":37259},{"id":"html:475ea725:94","tag":"p","openStart":37272,"attrEnd":37290,"openEnd":37291,"textRuns":[[37291,37354],[37358,37382]],"parentId":"html:475ea725:88","childIds":["html:475ea725:95"],"line":804,"column":13,"closeStart":37382,"closeEnd":37386},{"id":"html:475ea725:95","tag":"br","openStart":37354,"attrEnd":37357,"openEnd":37358,"textRuns":[],"parentId":"html:475ea725:94","childIds":[],"line":804,"column":53,"closeEnd":37358},{"id":"html:475ea725:96","tag":"a","openStart":37428,"attrEnd":37514,"openEnd":37515,"textRuns":[[37515,37526],[37558,37569],[37602,37611]],"parentId":"html:475ea725:81","childIds":["html:475ea725:97","html:475ea725:99"],"line":808,"column":9,"closeStart":37611,"closeEnd":37615},{"id":"html:475ea725:97","tag":"b","openStart":37526,"attrEnd":37528,"openEnd":37529,"textRuns":[[37529,37544]],"parentId":"html:475ea725:96","childIds":["html:475ea725:98"],"line":809,"column":11,"closeStart":37554,"closeEnd":37558},{"id":"html:475ea725:98","tag":"i","openStart":37544,"attrEnd":37546,"openEnd":37547,"textRuns":[[37547,37550]],"parentId":"html:475ea725:97","childIds":[],"line":809,"column":19,"closeStart":37550,"closeEnd":37554},{"id":"html:475ea725:99","tag":"span","openStart":37569,"attrEnd":37574,"openEnd":37575,"textRuns":[[37575,37595]],"parentId":"html:475ea725:96","childIds":[],"line":810,"column":11,"closeStart":37595,"closeEnd":37602},{"id":"html:475ea725:100","tag":"div","openStart":37625,"attrEnd":37645,"openEnd":37646,"textRuns":[[37646,37657],[37719,37730],[37817,37826]],"parentId":"html:475ea725:81","childIds":["html:475ea725:101","html:475ea725:102"],"line":813,"column":9,"closeStart":37826,"closeEnd":37832},{"id":"html:475ea725:101","tag":"button","openStart":37657,"attrEnd":37691,"openEnd":37692,"textRuns":[[37692,37710]],"parentId":"html:475ea725:100","childIds":[],"line":814,"column":11,"closeStart":37710,"closeEnd":37719},{"id":"html:475ea725:102","tag":"button","openStart":37730,"attrEnd":37770,"openEnd":37771,"textRuns":[[37771,37808]],"parentId":"html:475ea725:100","childIds":[],"line":815,"column":11,"closeStart":37808,"closeEnd":37817},{"id":"html:475ea725:103","tag":"section","openStart":37925,"attrEnd":37959,"openEnd":37960,"textRuns":[[37960,37967],[38001,38008],[38038,38045],[38143,38151],[38587,38594],[38668,38676],[38809,38814]],"parentId":"html:475ea725:34","childIds":["html:475ea725:104","html:475ea725:105","html:475ea725:106","html:475ea725:107","html:475ea725:114","html:475ea725:115"],"line":821,"column":5,"closeStart":38814,"closeEnd":38824},{"id":"html:475ea725:104","tag":"p","openStart":37967,"attrEnd":37984,"openEnd":37985,"textRuns":[[37985,37997]],"parentId":"html:475ea725:103","childIds":[],"line":822,"column":7,"closeStart":37997,"closeEnd":38001},{"id":"html:475ea725:105","tag":"h1","openStart":38008,"attrEnd":38011,"openEnd":38012,"textRuns":[[38012,38033]],"parentId":"html:475ea725:103","childIds":[],"line":823,"column":7,"closeStart":38033,"closeEnd":38038},{"id":"html:475ea725:106","tag":"p","openStart":38045,"attrEnd":38060,"openEnd":38061,"textRuns":[[38061,38139]],"parentId":"html:475ea725:103","childIds":[],"line":824,"column":7,"closeStart":38139,"closeEnd":38143},{"id":"html:475ea725:107","tag":"div","openStart":38151,"attrEnd":38176,"openEnd":38177,"textRuns":[[38177,38186],[38377,38386],[38574,38581]],"parentId":"html:475ea725:103","childIds":["html:475ea725:108","html:475ea725:113"],"line":826,"column":7,"closeStart":38581,"closeEnd":38587},{"id":"html:475ea725:108","tag":"div","openStart":38186,"attrEnd":38223,"openEnd":38224,"textRuns":[[38224,38235],[38293,38304],[38362,38371]],"parentId":"html:475ea725:107","childIds":["html:475ea725:109","html:475ea725:110","html:475ea725:111","html:475ea725:112"],"line":827,"column":9,"closeStart":38371,"closeEnd":38377},{"id":"html:475ea725:109","tag":"div","openStart":38235,"attrEnd":38257,"openEnd":38258,"textRuns":[],"parentId":"html:475ea725:108","childIds":[],"line":828,"column":11,"closeStart":38258,"closeEnd":38264},{"id":"html:475ea725:110","tag":"div","openStart":38264,"attrEnd":38286,"openEnd":38287,"textRuns":[],"parentId":"html:475ea725:108","childIds":[],"line":828,"column":40,"closeStart":38287,"closeEnd":38293},{"id":"html:475ea725:111","tag":"div","openStart":38304,"attrEnd":38326,"openEnd":38327,"textRuns":[],"parentId":"html:475ea725:108","childIds":[],"line":829,"column":11,"closeStart":38327,"closeEnd":38333},{"id":"html:475ea725:112","tag":"div","openStart":38333,"attrEnd":38355,"openEnd":38356,"textRuns":[],"parentId":"html:475ea725:108","childIds":[],"line":829,"column":40,"closeStart":38356,"closeEnd":38362},{"id":"html:475ea725:113","tag":"input","openStart":38386,"attrEnd":38573,"openEnd":38574,"textRuns":[],"parentId":"html:475ea725:107","childIds":[],"line":831,"column":9,"closeEnd":38574},{"id":"html:475ea725:114","tag":"div","openStart":38594,"attrEnd":38629,"openEnd":38630,"textRuns":[[38630,38662]],"parentId":"html:475ea725:103","childIds":[],"line":834,"column":7,"closeStart":38662,"closeEnd":38668},{"id":"html:475ea725:115","tag":"div","openStart":38676,"attrEnd":38720,"openEnd":38721,"textRuns":[[38721,38730],[38796,38803]],"parentId":"html:475ea725:103","childIds":["html:475ea725:116"],"line":836,"column":7,"closeStart":38803,"closeEnd":38809,"styleAttr":[38704,38719]},{"id":"html:475ea725:116","tag":"button","openStart":38730,"attrEnd":38771,"openEnd":38772,"textRuns":[[38772,38787]],"parentId":"html:475ea725:115","childIds":[],"line":837,"column":9,"closeStart":38787,"closeEnd":38796},{"id":"html:475ea725:117","tag":"section","openStart":38889,"attrEnd":38924,"openEnd":38925,"textRuns":[[38925,38932],[38963,38970],[38991,38998],[39087,39095],[39267,39274],[39464,39472],[39686,39691]],"parentId":"html:475ea725:34","childIds":["html:475ea725:118","html:475ea725:119","html:475ea725:120","html:475ea725:121","html:475ea725:123","html:475ea725:126"],"line":842,"column":5,"closeStart":39691,"closeEnd":39701},{"id":"html:475ea725:118","tag":"p","openStart":38932,"attrEnd":38949,"openEnd":38950,"textRuns":[[38950,38959]],"parentId":"html:475ea725:117","childIds":[],"line":843,"column":7,"closeStart":38959,"closeEnd":38963},{"id":"html:475ea725:119","tag":"h1","openStart":38970,"attrEnd":38973,"openEnd":38974,"textRuns":[[38974,38986]],"parentId":"html:475ea725:117","childIds":[],"line":844,"column":7,"closeStart":38986,"closeEnd":38991},{"id":"html:475ea725:120","tag":"p","openStart":38998,"attrEnd":39013,"openEnd":39014,"textRuns":[[39014,39083]],"parentId":"html:475ea725:117","childIds":[],"line":845,"column":7,"closeStart":39083,"closeEnd":39087},{"id":"html:475ea725:121","tag":"div","openStart":39095,"attrEnd":39135,"openEnd":39136,"textRuns":[[39136,39145],[39254,39261]],"parentId":"html:475ea725:117","childIds":["html:475ea725:122"],"line":847,"column":7,"closeStart":39261,"closeEnd":39267},{"id":"html:475ea725:122","tag":"input","openStart":39145,"attrEnd":39253,"openEnd":39254,"textRuns":[],"parentId":"html:475ea725:121","childIds":[],"line":848,"column":9,"closeEnd":39254},{"id":"html:475ea725:123","tag":"div","openStart":39274,"attrEnd":39297,"openEnd":39298,"textRuns":[[39298,39307],[39389,39398],[39451,39458]],"parentId":"html:475ea725:117","childIds":["html:475ea725:124","html:475ea725:125"],"line":850,"column":7,"closeStart":39458,"closeEnd":39464},{"id":"html:475ea725:124","tag":"span","openStart":39307,"attrEnd":39325,"openEnd":39326,"textRuns":[[39326,39382]],"parentId":"html:475ea725:123","childIds":[],"line":851,"column":9,"closeStart":39382,"closeEnd":39389},{"id":"html:475ea725:125","tag":"span","openStart":39398,"attrEnd":39439,"openEnd":39440,"textRuns":[[39440,39444]],"parentId":"html:475ea725:123","childIds":[],"line":852,"column":9,"closeStart":39444,"closeEnd":39451},{"id":"html:475ea725:126","tag":"div","openStart":39472,"attrEnd":39492,"openEnd":39493,"textRuns":[[39493,39502],[39570,39579],[39673,39680]],"parentId":"html:475ea725:117","childIds":["html:475ea725:127","html:475ea725:128"],"line":855,"column":7,"closeStart":39680,"closeEnd":39686},{"id":"html:475ea725:127","tag":"button","openStart":39502,"attrEnd":39545,"openEnd":39546,"textRuns":[[39546,39561]],"parentId":"html:475ea725:126","childIds":[],"line":856,"column":9,"closeStart":39561,"closeEnd":39570},{"id":"html:475ea725:128","tag":"span","openStart":39579,"attrEnd":39620,"openEnd":39621,"textRuns":[[39621,39666]],"parentId":"html:475ea725:126","childIds":[],"line":857,"column":9,"closeStart":39666,"closeEnd":39673,"styleAttr":[39605,39619]},{"id":"html:475ea725:129","tag":"section","openStart":39772,"attrEnd":39810,"openEnd":39811,"textRuns":[[39811,39818],[40549,40554]],"parentId":"html:475ea725:34","childIds":["html:475ea725:130"],"line":862,"column":5,"closeStart":40554,"closeEnd":40564},{"id":"html:475ea725:130","tag":"div","openStart":39818,"attrEnd":39841,"openEnd":39842,"textRuns":[[39842,39851],[39914,39923],[40536,40543]],"parentId":"html:475ea725:129","childIds":["html:475ea725:131","html:475ea725:134"],"line":863,"column":7,"closeStart":40543,"closeEnd":40549},{"id":"html:475ea725:131","tag":"div","openStart":39851,"attrEnd":39872,"openEnd":39873,"textRuns":[],"parentId":"html:475ea725:130","childIds":["html:475ea725:132","html:475ea725:133"],"line":864,"column":9,"closeStart":39908,"closeEnd":39914},{"id":"html:475ea725:132","tag":"i","openStart":39873,"attrEnd":39875,"openEnd":39876,"textRuns":[],"parentId":"html:475ea725:131","childIds":[],"line":864,"column":31,"closeStart":39876,"closeEnd":39880},{"id":"html:475ea725:133","tag":"span","openStart":39880,"attrEnd":39885,"openEnd":39886,"textRuns":[[39886,39901]],"parentId":"html:475ea725:131","childIds":[],"line":864,"column":38,"closeStart":39901,"closeEnd":39908},{"id":"html:475ea725:134","tag":"div","openStart":39923,"attrEnd":39944,"openEnd":39945,"textRuns":[[39945,39956],[40242,40253],[40521,40530]],"parentId":"html:475ea725:130","childIds":["html:475ea725:135","html:475ea725:141"],"line":865,"column":9,"closeStart":40530,"closeEnd":40536},{"id":"html:475ea725:135","tag":"div","openStart":39956,"attrEnd":39994,"openEnd":39995,"textRuns":[[39995,40008],[40050,40063],[40115,40128],[40178,40191],[40225,40236]],"parentId":"html:475ea725:134","childIds":["html:475ea725:136","html:475ea725:137","html:475ea725:138","html:475ea725:139"],"line":866,"column":11,"closeStart":40236,"closeEnd":40242},{"id":"html:475ea725:136","tag":"p","openStart":40008,"attrEnd":40025,"openEnd":40026,"textRuns":[[40026,40046]],"parentId":"html:475ea725:135","childIds":[],"line":867,"column":13,"closeStart":40046,"closeEnd":40050},{"id":"html:475ea725:137","tag":"p","openStart":40063,"attrEnd":40080,"openEnd":40081,"textRuns":[[40081,40111]],"parentId":"html:475ea725:135","childIds":[],"line":868,"column":13,"closeStart":40111,"closeEnd":40115},{"id":"html:475ea725:138","tag":"p","openStart":40128,"attrEnd":40146,"openEnd":40147,"textRuns":[[40147,40174]],"parentId":"html:475ea725:135","childIds":[],"line":869,"column":13,"closeStart":40174,"closeEnd":40178},{"id":"html:475ea725:139","tag":"div","openStart":40191,"attrEnd":40211,"openEnd":40212,"textRuns":[],"parentId":"html:475ea725:135","childIds":["html:475ea725:140"],"line":870,"column":13,"closeStart":40219,"closeEnd":40225},{"id":"html:475ea725:140","tag":"i","openStart":40212,"attrEnd":40214,"openEnd":40215,"textRuns":[],"parentId":"html:475ea725:139","childIds":[],"line":870,"column":34,"closeStart":40215,"closeEnd":40219},{"id":"html:475ea725:141","tag":"div","openStart":40253,"attrEnd":40289,"openEnd":40290,"textRuns":[[40290,40303],[40342,40355],[40398,40411],[40504,40515]],"parentId":"html:475ea725:134","childIds":["html:475ea725:142","html:475ea725:143","html:475ea725:144"],"line":872,"column":11,"closeStart":40515,"closeEnd":40521},{"id":"html:475ea725:142","tag":"p","openStart":40303,"attrEnd":40320,"openEnd":40321,"textRuns":[[40321,40338]],"parentId":"html:475ea725:141","childIds":[],"line":873,"column":13,"closeStart":40338,"closeEnd":40342},{"id":"html:475ea725:143","tag":"p","openStart":40355,"attrEnd":40372,"openEnd":40373,"textRuns":[[40373,40394]],"parentId":"html:475ea725:141","childIds":[],"line":874,"column":13,"closeStart":40394,"closeEnd":40398},{"id":"html:475ea725:144","tag":"div","openStart":40411,"attrEnd":40430,"openEnd":40431,"textRuns":[],"parentId":"html:475ea725:141","childIds":["html:475ea725:145","html:475ea725:146","html:475ea725:147"],"line":875,"column":13,"closeStart":40498,"closeEnd":40504},{"id":"html:475ea725:145","tag":"b","openStart":40431,"attrEnd":40445,"openEnd":40446,"textRuns":[[40446,40450]],"parentId":"html:475ea725:144","childIds":[],"line":875,"column":33,"closeStart":40450,"closeEnd":40454},{"id":"html:475ea725:146","tag":"span","openStart":40454,"attrEnd":40459,"openEnd":40460,"textRuns":[],"parentId":"html:475ea725:144","childIds":[],"line":875,"column":56,"closeStart":40460,"closeEnd":40467},{"id":"html:475ea725:147","tag":"em","openStart":40467,"attrEnd":40483,"openEnd":40484,"textRuns":[[40484,40493]],"parentId":"html:475ea725:144","childIds":[],"line":875,"column":69,"closeStart":40493,"closeEnd":40498},{"id":"html:475ea725:148","tag":"section","openStart":40629,"attrEnd":40665,"openEnd":40666,"textRuns":[[40666,40673],[40699,40706],[40742,40749],[40841,40849],[40881,40888],[40959,40964]],"parentId":"html:475ea725:34","childIds":["html:475ea725:149","html:475ea725:150","html:475ea725:151","html:475ea725:152","html:475ea725:153"],"line":882,"column":5,"closeStart":40964,"closeEnd":40974},{"id":"html:475ea725:149","tag":"p","openStart":40673,"attrEnd":40690,"openEnd":40691,"textRuns":[[40691,40695]],"parentId":"html:475ea725:148","childIds":[],"line":883,"column":7,"closeStart":40695,"closeEnd":40699},{"id":"html:475ea725:150","tag":"h1","openStart":40706,"attrEnd":40709,"openEnd":40710,"textRuns":[[40710,40737]],"parentId":"html:475ea725:148","childIds":[],"line":884,"column":7,"closeStart":40737,"closeEnd":40742},{"id":"html:475ea725:151","tag":"p","openStart":40749,"attrEnd":40764,"openEnd":40765,"textRuns":[[40765,40837]],"parentId":"html:475ea725:148","childIds":[],"line":885,"column":7,"closeStart":40837,"closeEnd":40841},{"id":"html:475ea725:152","tag":"div","openStart":40849,"attrEnd":40874,"openEnd":40875,"textRuns":[],"parentId":"html:475ea725:148","childIds":[],"line":887,"column":7,"closeStart":40875,"closeEnd":40881},{"id":"html:475ea725:153","tag":"div","openStart":40888,"attrEnd":40915,"openEnd":40916,"textRuns":[[40916,40953]],"parentId":"html:475ea725:148","childIds":[],"line":888,"column":7,"closeStart":40953,"closeEnd":40959},{"id":"html:475ea725:154","tag":"section","openStart":41039,"attrEnd":41075,"openEnd":41076,"textRuns":[[41076,41083],[42091,42096]],"parentId":"html:475ea725:34","childIds":["html:475ea725:155"],"line":892,"column":5,"closeStart":42096,"closeEnd":42106},{"id":"html:475ea725:155","tag":"div","openStart":41083,"attrEnd":41108,"openEnd":41109,"textRuns":[[41109,41118],[41156,41166],[41710,41720],[41761,41770],[41813,41822],[41874,41883],[41938,41947],[42078,42085]],"parentId":"html:475ea725:154","childIds":["html:475ea725:156","html:475ea725:157","html:475ea725:166","html:475ea725:167","html:475ea725:168","html:475ea725:169","html:475ea725:170"],"line":893,"column":7,"closeStart":42085,"closeEnd":42091},{"id":"html:475ea725:156","tag":"p","openStart":41118,"attrEnd":41145,"openEnd":41146,"textRuns":[[41146,41152]],"parentId":"html:475ea725:155","childIds":[],"line":894,"column":9,"closeStart":41152,"closeEnd":41156},{"id":"html:475ea725:157","tag":"div","openStart":41166,"attrEnd":41197,"openEnd":41198,"textRuns":[[41198,41209],[41695,41704]],"parentId":"html:475ea725:155","childIds":["html:475ea725:158"],"line":896,"column":9,"closeStart":41704,"closeEnd":41710},{"id":"html:475ea725:158","tag":"div","openStart":41209,"attrEnd":41235,"openEnd":41236,"textRuns":[[41236,41249],[41369,41382],[41678,41689]],"parentId":"html:475ea725:157","childIds":["html:475ea725:159","html:475ea725:161"],"line":897,"column":11,"closeStart":41689,"closeEnd":41695},{"id":"html:475ea725:159","tag":"div","openStart":41249,"attrEnd":41293,"openEnd":41294,"textRuns":[[41294,41309],[41350,41363]],"parentId":"html:475ea725:158","childIds":["html:475ea725:160"],"line":898,"column":13,"closeStart":41363,"closeEnd":41369},{"id":"html:475ea725:160","tag":"img","openStart":41309,"attrEnd":41349,"openEnd":41350,"textRuns":[],"parentId":"html:475ea725:159","childIds":[],"line":899,"column":15,"closeEnd":41350},{"id":"html:475ea725:161","tag":"div","openStart":41382,"attrEnd":41427,"openEnd":41428,"textRuns":[[41428,41443],[41510,41525],[41659,41672]],"parentId":"html:475ea725:158","childIds":["html:475ea725:162","html:475ea725:163"],"line":901,"column":13,"closeStart":41672,"closeEnd":41678},{"id":"html:475ea725:162","tag":"img","openStart":41443,"attrEnd":41509,"openEnd":41510,"textRuns":[],"parentId":"html:475ea725:161","childIds":[],"line":902,"column":15,"closeEnd":41510},{"id":"html:475ea725:163","tag":"div","openStart":41525,"attrEnd":41543,"openEnd":41544,"textRuns":[[41544,41561],[41587,41604],[41638,41653]],"parentId":"html:475ea725:161","childIds":["html:475ea725:164","html:475ea725:165"],"line":903,"column":15,"closeStart":41653,"closeEnd":41659},{"id":"html:475ea725:164","tag":"b","openStart":41561,"attrEnd":41578,"openEnd":41579,"textRuns":[[41579,41583]],"parentId":"html:475ea725:163","childIds":[],"line":904,"column":17,"closeStart":41583,"closeEnd":41587},{"id":"html:475ea725:165","tag":"i","openStart":41604,"attrEnd":41621,"openEnd":41622,"textRuns":[[41622,41634]],"parentId":"html:475ea725:163","childIds":[],"line":905,"column":17,"closeStart":41634,"closeEnd":41638},{"id":"html:475ea725:166","tag":"div","openStart":41720,"attrEnd":41739,"openEnd":41740,"textRuns":[[41740,41755]],"parentId":"html:475ea725:155","childIds":[],"line":911,"column":9,"closeStart":41755,"closeEnd":41761},{"id":"html:475ea725:167","tag":"h2","openStart":41770,"attrEnd":41803,"openEnd":41804,"textRuns":[[41804,41808]],"parentId":"html:475ea725:155","childIds":[],"line":912,"column":9,"closeStart":41808,"closeEnd":41813},{"id":"html:475ea725:168","tag":"h3","openStart":41822,"attrEnd":41856,"openEnd":41857,"textRuns":[[41857,41869]],"parentId":"html:475ea725:155","childIds":[],"line":913,"column":9,"closeStart":41869,"closeEnd":41874},{"id":"html:475ea725:169","tag":"div","openStart":41883,"attrEnd":41920,"openEnd":41921,"textRuns":[[41921,41932]],"parentId":"html:475ea725:155","childIds":[],"line":914,"column":9,"closeStart":41932,"closeEnd":41938},{"id":"html:475ea725:170","tag":"div","openStart":41947,"attrEnd":41986,"openEnd":41987,"textRuns":[[41987,41998],[42063,42072]],"parentId":"html:475ea725:155","childIds":["html:475ea725:171"],"line":915,"column":9,"closeStart":42072,"closeEnd":42078,"styleAttr":[41975,41985]},{"id":"html:475ea725:171","tag":"button","openStart":41998,"attrEnd":42035,"openEnd":42036,"textRuns":[[42036,42054]],"parentId":"html:475ea725:170","childIds":[],"line":916,"column":11,"closeStart":42054,"closeEnd":42063},{"id":"html:475ea725:172","tag":"section","openStart":42171,"attrEnd":42208,"openEnd":42209,"textRuns":[[42209,42216],[42246,42253],[42274,42282],[42466,42474],[42545,42550]],"parentId":"html:475ea725:34","childIds":["html:475ea725:173","html:475ea725:174","html:475ea725:175","html:475ea725:180"],"line":922,"column":5,"closeStart":42550,"closeEnd":42560},{"id":"html:475ea725:173","tag":"p","openStart":42216,"attrEnd":42233,"openEnd":42234,"textRuns":[[42234,42242]],"parentId":"html:475ea725:172","childIds":[],"line":923,"column":7,"closeStart":42242,"closeEnd":42246},{"id":"html:475ea725:174","tag":"h1","openStart":42253,"attrEnd":42256,"openEnd":42257,"textRuns":[[42257,42269]],"parentId":"html:475ea725:172","childIds":[],"line":924,"column":7,"closeStart":42269,"closeEnd":42274},{"id":"html:475ea725:175","tag":"div","openStart":42282,"attrEnd":42299,"openEnd":42300,"textRuns":[[42300,42309],[42400,42409],[42453,42460]],"parentId":"html:475ea725:172","childIds":["html:475ea725:176","html:475ea725:179"],"line":926,"column":7,"closeStart":42460,"closeEnd":42466},{"id":"html:475ea725:176","tag":"div","openStart":42309,"attrEnd":42332,"openEnd":42333,"textRuns":[],"parentId":"html:475ea725:175","childIds":["html:475ea725:177","html:475ea725:178"],"line":927,"column":9,"closeStart":42394,"closeEnd":42400},{"id":"html:475ea725:177","tag":"span","openStart":42333,"attrEnd":42338,"openEnd":42339,"textRuns":[[42339,42356]],"parentId":"html:475ea725:176","childIds":[],"line":927,"column":33,"closeStart":42356,"closeEnd":42363},{"id":"html:475ea725:178","tag":"span","openStart":42363,"attrEnd":42380,"openEnd":42381,"textRuns":[[42381,42387]],"parentId":"html:475ea725:176","childIds":[],"line":927,"column":63,"closeStart":42387,"closeEnd":42394},{"id":"html:475ea725:179","tag":"div","openStart":42409,"attrEnd":42446,"openEnd":42447,"textRuns":[],"parentId":"html:475ea725:175","childIds":[],"line":928,"column":9,"closeStart":42447,"closeEnd":42453},{"id":"html:475ea725:180","tag":"div","openStart":42474,"attrEnd":42504,"openEnd":42505,"textRuns":[[42505,42539]],"parentId":"html:475ea725:172","childIds":[],"line":931,"column":7,"closeStart":42539,"closeEnd":42545},{"id":"html:475ea725:181","tag":"section","openStart":42645,"attrEnd":42682,"openEnd":42683,"textRuns":[[42683,42690],[44182,44190],[44309,44314]],"parentId":"html:475ea725:34","childIds":["html:475ea725:182","html:475ea725:213"],"line":935,"column":5,"closeStart":44314,"closeEnd":44324},{"id":"html:475ea725:182","tag":"div","openStart":42690,"attrEnd":42705,"openEnd":42706,"textRuns":[[42706,42715],[42790,42800],[42864,42873],[42920,42930],[44062,44072],[44169,44176]],"parentId":"html:475ea725:181","childIds":["html:475ea725:183","html:475ea725:185","html:475ea725:187","html:475ea725:188","html:475ea725:210"],"line":936,"column":7,"closeStart":44176,"closeEnd":44182},{"id":"html:475ea725:183","tag":"p","openStart":42715,"attrEnd":42733,"openEnd":42734,"textRuns":[[42734,42749],[42753,42786]],"parentId":"html:475ea725:182","childIds":["html:475ea725:184"],"line":937,"column":9,"closeStart":42786,"closeEnd":42790},{"id":"html:475ea725:184","tag":"br","openStart":42749,"attrEnd":42752,"openEnd":42753,"textRuns":[],"parentId":"html:475ea725:183","childIds":[],"line":937,"column":33,"closeEnd":42753},{"id":"html:475ea725:185","tag":"h1","openStart":42800,"attrEnd":42818,"openEnd":42819,"textRuns":[[42819,42828]],"parentId":"html:475ea725:182","childIds":["html:475ea725:186"],"line":939,"column":9,"closeStart":42859,"closeEnd":42864},{"id":"html:475ea725:186","tag":"em","openStart":42828,"attrEnd":42844,"openEnd":42845,"textRuns":[[42845,42854]],"parentId":"html:475ea725:185","childIds":[],"line":939,"column":31,"closeStart":42854,"closeEnd":42859},{"id":"html:475ea725:187","tag":"p","openStart":42873,"attrEnd":42891,"openEnd":42892,"textRuns":[[42892,42916]],"parentId":"html:475ea725:182","childIds":[],"line":940,"column":9,"closeStart":42916,"closeEnd":42920},{"id":"html:475ea725:188","tag":"div","openStart":42930,"attrEnd":42949,"openEnd":42950,"textRuns":[[42950,42961],[43040,43051],[43127,43138],[43251,43262],[43348,43359],[43462,43473],[43504,43515],[43952,43963],[44047,44056]],"parentId":"html:475ea725:182","childIds":["html:475ea725:189","html:475ea725:190","html:475ea725:191","html:475ea725:194","html:475ea725:197","html:475ea725:200","html:475ea725:201","html:475ea725:208"],"line":942,"column":9,"closeStart":44056,"closeEnd":44062},{"id":"html:475ea725:189","tag":"img","openStart":42961,"attrEnd":43039,"openEnd":43040,"textRuns":[],"parentId":"html:475ea725:188","childIds":[],"line":943,"column":11,"closeEnd":43040},{"id":"html:475ea725:190","tag":"p","openStart":43051,"attrEnd":43074,"openEnd":43075,"textRuns":[[43075,43123]],"parentId":"html:475ea725:188","childIds":[],"line":944,"column":11,"closeStart":43123,"closeEnd":43127},{"id":"html:475ea725:191","tag":"div","openStart":43138,"attrEnd":43162,"openEnd":43163,"textRuns":[],"parentId":"html:475ea725:188","childIds":["html:475ea725:192","html:475ea725:193"],"line":945,"column":11,"closeStart":43245,"closeEnd":43251},{"id":"html:475ea725:192","tag":"span","openStart":43163,"attrEnd":43178,"openEnd":43179,"textRuns":[[43179,43183]],"parentId":"html:475ea725:191","childIds":[],"line":945,"column":36,"closeStart":43183,"closeEnd":43190},{"id":"html:475ea725:193","tag":"span","openStart":43190,"attrEnd":43205,"openEnd":43206,"textRuns":[[43206,43238]],"parentId":"html:475ea725:191","childIds":[],"line":945,"column":63,"closeStart":43238,"closeEnd":43245},{"id":"html:475ea725:194","tag":"div","openStart":43262,"attrEnd":43286,"openEnd":43287,"textRuns":[],"parentId":"html:475ea725:188","childIds":["html:475ea725:195","html:475ea725:196"],"line":946,"column":11,"closeStart":43342,"closeEnd":43348},{"id":"html:475ea725:195","tag":"span","openStart":43287,"attrEnd":43302,"openEnd":43303,"textRuns":[[43303,43307]],"parentId":"html:475ea725:194","childIds":[],"line":946,"column":36,"closeStart":43307,"closeEnd":43314},{"id":"html:475ea725:196","tag":"span","openStart":43314,"attrEnd":43329,"openEnd":43330,"textRuns":[[43330,43335]],"parentId":"html:475ea725:194","childIds":[],"line":946,"column":63,"closeStart":43335,"closeEnd":43342},{"id":"html:475ea725:197","tag":"div","openStart":43359,"attrEnd":43383,"openEnd":43384,"textRuns":[],"parentId":"html:475ea725:188","childIds":["html:475ea725:198","html:475ea725:199"],"line":947,"column":11,"closeStart":43456,"closeEnd":43462},{"id":"html:475ea725:198","tag":"span","openStart":43384,"attrEnd":43399,"openEnd":43400,"textRuns":[[43400,43405]],"parentId":"html:475ea725:197","childIds":[],"line":947,"column":36,"closeStart":43405,"closeEnd":43412},{"id":"html:475ea725:199","tag":"span","openStart":43412,"attrEnd":43427,"openEnd":43428,"textRuns":[[43428,43449]],"parentId":"html:475ea725:197","childIds":[],"line":947,"column":64,"closeStart":43449,"closeEnd":43456},{"id":"html:475ea725:200","tag":"div","openStart":43473,"attrEnd":43497,"openEnd":43498,"textRuns":[],"parentId":"html:475ea725:188","childIds":[],"line":948,"column":11,"closeStart":43498,"closeEnd":43504},{"id":"html:475ea725:201","tag":"div","openStart":43515,"attrEnd":43540,"openEnd":43541,"textRuns":[[43541,43554],[43764,43777],[43935,43946]],"parentId":"html:475ea725:188","childIds":["html:475ea725:202","html:475ea725:205"],"line":949,"column":11,"closeStart":43946,"closeEnd":43952},{"id":"html:475ea725:202","tag":"div","openStart":43554,"attrEnd":43582,"openEnd":43583,"textRuns":[[43583,43598],[43662,43677],[43745,43758]],"parentId":"html:475ea725:201","childIds":["html:475ea725:203","html:475ea725:204"],"line":950,"column":13,"closeStart":43758,"closeEnd":43764},{"id":"html:475ea725:203","tag":"img","openStart":43598,"attrEnd":43661,"openEnd":43662,"textRuns":[],"parentId":"html:475ea725:202","childIds":[],"line":951,"column":15,"closeEnd":43662},{"id":"html:475ea725:204","tag":"img","openStart":43677,"attrEnd":43744,"openEnd":43745,"textRuns":[],"parentId":"html:475ea725:202","childIds":[],"line":952,"column":15,"closeEnd":43745},{"id":"html:475ea725:205","tag":"div","openStart":43777,"attrEnd":43805,"openEnd":43806,"textRuns":[[43806,43821],[43876,43891],[43916,43929]],"parentId":"html:475ea725:201","childIds":["html:475ea725:206","html:475ea725:207"],"line":954,"column":13,"closeStart":43929,"closeEnd":43935},{"id":"html:475ea725:206","tag":"img","openStart":43821,"attrEnd":43875,"openEnd":43876,"textRuns":[],"parentId":"html:475ea725:205","childIds":[],"line":955,"column":15,"closeEnd":43876},{"id":"html:475ea725:207","tag":"span","openStart":43891,"attrEnd":43896,"openEnd":43897,"textRuns":[[43897,43909]],"parentId":"html:475ea725:205","childIds":[],"line":956,"column":15,"closeStart":43909,"closeEnd":43916},{"id":"html:475ea725:208","tag":"div","openStart":43963,"attrEnd":43986,"openEnd":43987,"textRuns":[[43987,43997]],"parentId":"html:475ea725:188","childIds":["html:475ea725:209"],"line":959,"column":11,"closeStart":44041,"closeEnd":44047},{"id":"html:475ea725:209","tag":"span","openStart":43997,"attrEnd":44016,"openEnd":44017,"textRuns":[[44017,44034]],"parentId":"html:475ea725:208","childIds":[],"line":959,"column":44,"closeStart":44034,"closeEnd":44041},{"id":"html:475ea725:210","tag":"p","openStart":44072,"attrEnd":44090,"openEnd":44091,"textRuns":[[44144,44165]],"parentId":"html:475ea725:182","childIds":["html:475ea725:211","html:475ea725:212"],"line":962,"column":9,"closeStart":44165,"closeEnd":44169},{"id":"html:475ea725:211","tag":"b","openStart":44091,"attrEnd":44093,"openEnd":44094,"textRuns":[[44094,44136]],"parentId":"html:475ea725:210","childIds":[],"line":962,"column":28,"closeStart":44136,"closeEnd":44140},{"id":"html:475ea725:212","tag":"br","openStart":44140,"attrEnd":44143,"openEnd":44144,"textRuns":[],"parentId":"html:475ea725:210","childIds":[],"line":962,"column":49,"closeEnd":44144},{"id":"html:475ea725:213","tag":"div","openStart":44190,"attrEnd":44221,"openEnd":44222,"textRuns":[[44222,44231],[44296,44303]],"parentId":"html:475ea725:181","childIds":["html:475ea725:214"],"line":965,"column":7,"closeStart":44303,"closeEnd":44309},{"id":"html:475ea725:214","tag":"button","openStart":44231,"attrEnd":44274,"openEnd":44275,"textRuns":[[44275,44287]],"parentId":"html:475ea725:213","childIds":[],"line":966,"column":9,"closeStart":44287,"closeEnd":44296},{"id":"html:475ea725:215","tag":"div","openStart":44401,"attrEnd":44449,"openEnd":44450,"textRuns":[[44450,44453],[44544,44547],[44595,44598],[44650,44653],[44725,44728],[44810,44813],[44845,44846]],"parentId":"html:475ea725:6","childIds":["html:475ea725:216","html:475ea725:218","html:475ea725:219","html:475ea725:220","html:475ea725:221","html:475ea725:224"],"line":973,"column":1,"closeStart":44846,"closeEnd":44852},{"id":"html:475ea725:216","tag":"div","openStart":44453,"attrEnd":44494,"openEnd":44495,"textRuns":[],"parentId":"html:475ea725:215","childIds":["html:475ea725:217"],"line":974,"column":3,"closeStart":44538,"closeEnd":44544},{"id":"html:475ea725:217","tag":"img","openStart":44495,"attrEnd":44537,"openEnd":44538,"textRuns":[],"parentId":"html:475ea725:216","childIds":[],"line":974,"column":45,"closeEnd":44538},{"id":"html:475ea725:218","tag":"div","openStart":44547,"attrEnd":44588,"openEnd":44589,"textRuns":[],"parentId":"html:475ea725:215","childIds":[],"line":975,"column":3,"closeStart":44589,"closeEnd":44595},{"id":"html:475ea725:219","tag":"div","openStart":44598,"attrEnd":44643,"openEnd":44644,"textRuns":[],"parentId":"html:475ea725:215","childIds":[],"line":976,"column":3,"closeStart":44644,"closeEnd":44650},{"id":"html:475ea725:220","tag":"div","openStart":44653,"attrEnd":44718,"openEnd":44719,"textRuns":[],"parentId":"html:475ea725:215","childIds":[],"line":977,"column":3,"closeStart":44719,"closeEnd":44725},{"id":"html:475ea725:221","tag":"div","openStart":44728,"attrEnd":44767,"openEnd":44768,"textRuns":[],"parentId":"html:475ea725:215","childIds":["html:475ea725:222","html:475ea725:223"],"line":978,"column":3,"closeStart":44804,"closeEnd":44810},{"id":"html:475ea725:222","tag":"span","openStart":44768,"attrEnd":44773,"openEnd":44774,"textRuns":[[44774,44787]],"parentId":"html:475ea725:221","childIds":[],"line":978,"column":43,"closeStart":44787,"closeEnd":44794},{"id":"html:475ea725:223","tag":"b","openStart":44794,"attrEnd":44796,"openEnd":44797,"textRuns":[[44797,44800]],"parentId":"html:475ea725:221","childIds":[],"line":978,"column":69,"closeStart":44800,"closeEnd":44804},{"id":"html:475ea725:224","tag":"div","openStart":44813,"attrEnd":44838,"openEnd":44839,"textRuns":[],"parentId":"html:475ea725:215","childIds":[],"line":979,"column":3,"closeStart":44839,"closeEnd":44845}]}</script>
+<meta charset="utf-8" data-inspector-id="html:475ea725:2">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" data-inspector-id="html:475ea725:3">
+<meta name="theme-color" content="#04070E" data-inspector-id="html:475ea725:4">
+<title>未定义身份协议 · Beyond Context</title>
+<link rel="preload" href="assets/back.webp" as="image" data-inspector-id="html:475ea725:5">
+<style>
+/* ============================================================
+   Beyond Context · 未定义身份协议
+   ============================================================ */
+@font-face{
+  font-family:"Audiowide";
+  src:url("assets/Audiowide-Regular.ttf") format("truetype");
+  font-display:swap;
+}
+:root{
+  --ink:#F3E1CD;
+  --ink-70:rgba(243,225,205,.70);
+  --ink-45:rgba(243,225,205,.45);
+  --ink-18:rgba(243,225,205,.18);
+  --navy:#001A46;
+  --navy-deep:#04070E;
+  --blue:#6FB2FF;
+  --cyan:#8FE7FF;
+  --warn:#FF6B6B;
+  --en:"Audiowide",ui-monospace,monospace;
+  --cn:"PingFang SC","HarmonyOS Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.8,.24,1);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{
+  background:var(--navy-deep);
+  color:var(--ink);
+  font-family:var(--cn);
+  overflow:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+button{font-family:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+input{font-family:inherit;color:inherit;background:none;border:0;outline:none}
+
+/* 预载图（不占布局） */
+.pre{position:absolute;width:0;height:0;overflow:hidden;opacity:0;pointer-events:none}
+.pre img{width:1px;height:1px}
+
+/* ---------- 背景层 ---------- */
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:
+  radial-gradient(120% 80% at 50% -10%,#0B2350 0%,#05101F 42%,#03060C 100%)}
+.bg__city{
+  position:absolute;inset:-6%;
+  background:url("assets/city.webp") center 18%/cover no-repeat;
+  opacity:.30;filter:blur(1.2px) saturate(.9);
+  transform:scale(1.04);
+  animation:drift 42s ease-in-out infinite alternate;
+}
+@keyframes drift{from{transform:scale(1.04) translate3d(0,0,0)}to{transform:scale(1.1) translate3d(0,-1.5%,0)}}
+.bg__glow{
+  position:absolute;left:50%;top:26%;width:120vw;height:120vw;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(95,168,255,.20) 0%,rgba(95,168,255,.06) 38%,transparent 68%);
+  animation:breathe 9s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{opacity:.75}50%{opacity:1}}
+.bg__grid{
+  position:absolute;inset:0;opacity:.16;
+  background-image:linear-gradient(rgba(243,225,205,.10) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(243,225,205,.10) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(120% 90% at 50% 40%,#000 20%,transparent 80%);
+}
+.bg__vignette{position:absolute;inset:0;background:radial-gradient(110% 80% at 50% 50%,transparent 45%,rgba(0,0,0,.72) 100%)}
+.bg__scan{
+  position:absolute;inset:0;opacity:.05;pointer-events:none;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.5) 0 1px,transparent 1px 3px);
+  mix-blend-mode:overlay;
+}
+
+.bg__rain{position:absolute;left:-6%;right:-6%;top:0;bottom:0;overflow:hidden;pointer-events:none;opacity:.34}
+.bg__rain i{
+  position:absolute;left:0;right:0;top:-300px;height:calc(100% + 300px);display:block;
+  background-image:repeating-linear-gradient(102deg,rgba(198,224,255,.30) 0 .6px,transparent .6px 11px);
+  background-size:auto 300px;
+  animation:rainfall 1.05s linear infinite;
+}
+.bg__rain i:nth-child(2){
+  opacity:.55;
+  background-image:repeating-linear-gradient(96deg,rgba(198,224,255,.22) 0 .6px,transparent .6px 17px);
+  animation-duration:1.6s;animation-delay:-.5s;
+}
+@keyframes rainfall{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,300px,0)}}
+
+/* ---------- 舞台 ---------- */
+.stage{
+  position:relative;z-index:2;
+  height:100dvh;
+  display:flex;flex-direction:column;
+  padding:calc(env(safe-area-inset-top) + 18px) 22px calc(env(safe-area-inset-bottom) + 16px);
+}
+.hud{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--en);font-size:9.5px;letter-spacing:.22em;
+  color:var(--ink-45);text-transform:uppercase;flex:0 0 auto;
+}
+.hud__step b{color:var(--ink-70);font-weight:400}
+.hud__reset{
+  font-family:var(--cn);font-size:9.5px;letter-spacing:.18em;
+  color:rgba(243,225,205,.34);padding:4px 2px;
+  transition:color .25s;
+}
+.hud__reset:hover{color:rgba(243,225,205,.8)}
+.hud__bar{position:relative;height:1px;background:var(--ink-18);margin-top:14px;flex:0 0 auto}
+.hud__bar i{position:absolute;left:0;top:0;height:100%;width:11%;background:var(--ink);transition:width .8s var(--ease)}
+
+main{position:relative;flex:1 1 auto;min-height:0}
+.scene{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;justify-content:center;
+  opacity:0;pointer-events:none;transform:translateY(18px);
+  transition:opacity .7s var(--ease),transform .7s var(--ease);
+  overflow-y:auto;overscroll-behavior:contain;
+  scrollbar-width:none;
+}
+.scene::-webkit-scrollbar{display:none}
+.scene.is-active{opacity:1;pointer-events:auto;transform:none}
+.scene.is-leaving{opacity:0;transform:translateY(-14px)}
+
+/* ---------- 通用排版 ---------- */
+.kicker--c{text-align:center;justify-content:center}
+.kicker{
+  font-family:var(--en);font-size:10px;letter-spacing:.34em;
+  color:var(--blue);text-transform:uppercase;margin:0 0 16px;
+  display:flex;align-items:center;gap:10px;
+}
+.kicker::before{content:"";width:22px;height:1px;background:currentColor;opacity:.7}
+h1{
+  font-size:clamp(26px,7.6vw,34px);font-weight:800;line-height:1.28;
+  letter-spacing:.10em;margin:0 0 14px;
+  text-shadow:0 0 26px rgba(111,178,255,.28);
+}
+h1 .light{color:inherit;font-weight:800}
+.lede{
+  font-size:13.5px;line-height:2.05;color:var(--ink-70);
+  letter-spacing:.06em;margin:0 0 26px;max-width:34em;
+}
+.lede em{font-style:normal;color:var(--ink);border-bottom:1px solid var(--ink-18);padding-bottom:1px}
+.tiny{font-family:var(--en);font-size:9px;letter-spacing:.2em;color:var(--ink-45);text-transform:uppercase}
+
+/* 按钮 */
+.btn{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;height:52px;
+  border:1px solid var(--ink-45);
+  font-size:13px;letter-spacing:.30em;color:var(--ink);
+  background:linear-gradient(180deg,rgba(243,225,205,.07),rgba(243,225,205,.02));
+  transition:.35s var(--ease);
+}
+.btn::after{
+  content:"";position:absolute;inset:4px;border:1px solid var(--ink-18);pointer-events:none;
+}
+.btn:hover{background:rgba(243,225,205,.13);border-color:var(--ink);box-shadow:0 0 24px rgba(243,225,205,.12)}
+.btn:active{transform:translateY(1px)}
+.btn--ghost{width:auto;height:44px;padding:0 12px;border:0;background:none;font-size:11px;letter-spacing:.2em;color:var(--ink-55);text-decoration:underline;text-decoration-color:rgba(243,225,205,.35);text-underline-offset:5px}
+.btn--ghost::after{display:none}
+.btn--ghost:hover{color:var(--ink);background:none;box-shadow:none}
+.btn:disabled{opacity:.32;pointer-events:none}
+.actions{display:flex;flex-direction:column;align-items:center;gap:10px}
+
+/* 场景分幕标记 */
+.act{display:flex;align-items:baseline;gap:12px;margin-bottom:20px}
+.act__no{font-family:var(--en);font-size:11px;color:var(--ink-45);letter-spacing:.2em}
+.act__name{font-family:var(--en);font-size:9px;letter-spacing:.3em;color:var(--ink-45);text-transform:uppercase}
+
+/* ============ 01 信封 ============ */
+#s-envelope .scene-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%;padding-bottom:6px}
+.env-wrap{position:relative;width:min(88vw,344px);margin:4px 0 0}
+.env{
+  position:relative;width:100%;aspect-ratio:328 / 216;
+  cursor:pointer;outline:none;perspective:900px;
+  filter:drop-shadow(0 26px 52px rgba(0,0,0,.66));
+  transition:transform .8s var(--ease);
+}
+.env:hover{transform:translateY(-3px)}
+.env:focus-visible{outline:1px solid rgba(143,231,255,.55);outline-offset:12px}
+.env__halo{
+  position:absolute;left:50%;top:50%;width:132%;height:184%;z-index:0;
+  transform:translate(-50%,-50%);pointer-events:none;
+  background:radial-gradient(ellipse at 50% 55%,rgba(111,178,255,.22),rgba(95,168,255,.06) 44%,transparent 70%);
+  animation:breathe 7s ease-in-out infinite;
+}
+/* 背板 */
+.env__back{
+  position:absolute;inset:0;z-index:1;
+  clip-path:polygon(5% 0,95% 0,100% 7.4%,100% 92.6%,95% 100%,5% 100%,0 92.6%,0 7.4%);
+  background:linear-gradient(160deg,#082049,#03102A 60%,#02070F);
+}
+/* 信纸 */
+.env__paper{
+  position:absolute;left:9%;right:9%;top:4%;height:94%;z-index:2;
+  display:flex;flex-direction:column;align-items:center;
+  padding:7% 9% 0;overflow:hidden;
+  background:linear-gradient(172deg,#FCF5E9,#F0E1CA 60%,#E1CCB0);
+  box-shadow:0 12px 34px rgba(0,0,0,.5);
+  transform:translateY(0);
+  transition:transform 1.1s var(--ease);
+}
+.env.is-open .env__paper{transform:translateY(-74%)}
+.paper__tag{font-family:var(--en);font-size:7.5px;letter-spacing:.3em;color:rgba(6,20,48,.72);white-space:nowrap}
+.paper__qr{width:32%;margin-top:6%;display:block;filter:contrast(1.06)}
+.paper__hint{margin-top:5%;font-family:var(--en);font-size:6px;letter-spacing:.22em;color:rgba(6,20,48,.5)}
+/* 正面 */
+.env__front{
+  position:absolute;inset:0;z-index:3;
+  clip-path:polygon(5% 0,95% 0,100% 7.4%,100% 92.6%,95% 100%,5% 100%,0 92.6%,0 7.4%);
+  background:linear-gradient(158deg,#0D2E66 0%,#071B40 46%,#030F28 100%);
+  display:block;padding:0;
+}
+.env__front::after{
+  content:"";position:absolute;inset:3.4% 3%;pointer-events:none;
+  border:1px solid rgba(243,225,205,.15);
+}
+.env__mark{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);
+  width:40%;max-width:160px;height:auto;opacity:.95;
+  filter:drop-shadow(0 0 16px rgba(111,178,255,.3))}
+.env__meta{position:absolute;left:9%;right:9%;bottom:6.5%;margin:0;text-align:left;
+  display:flex;flex-direction:column;gap:4px}
+.env__meta div{display:flex;align-items:baseline;gap:1px;
+  font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  font-size:7.5px;letter-spacing:.12em;line-height:1.55}
+.env__meta dt{color:rgba(143,231,255,.6);flex:0 0 auto}
+.env__meta dt::after{content:"：";color:rgba(143,231,255,.45)}
+.env__meta dd{margin:0;color:rgba(243,225,205,.74);flex:1 1 auto;
+  border-bottom:1px dashed rgba(243,225,205,.16);padding-bottom:1px}
+/* 封盖 */
+.env__flap{
+  position:absolute;left:0;top:0;width:100%;height:30%;z-index:4;
+  clip-path:polygon(0 0,100% 0,50% 100%);
+  background:linear-gradient(180deg,#14407F 0%,#0A2451 62%,#051127 100%);
+  transform-origin:50% 0;transform:rotateX(0deg);
+  transition:transform 1.1s var(--ease);
+}
+.env__flap::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(255,255,255,.06),transparent 30%,transparent 70%,rgba(0,0,0,.18));
+}
+.env.is-open .env__flap{
+  transform:rotateX(-176deg);z-index:1;
+  background:linear-gradient(180deg,#061430,#030B1C 70%);
+}
+/* 芯片封印 */
+.env__seal{
+  position:absolute;left:50%;top:30%;width:14%;aspect-ratio:1;z-index:5;
+  transform:translate(-50%,-50%);
+  transition:opacity .5s var(--ease),transform .65s var(--ease);
+}
+.env__seal svg{display:block;width:100%;height:100%;overflow:visible;
+  filter:drop-shadow(0 0 9px rgba(143,231,255,.5))}
+.env.is-unseal .env__seal svg{animation:chipGlow .65s ease}
+@keyframes chipGlow{
+  0%,100%{filter:drop-shadow(0 0 9px rgba(143,231,255,.5))}
+  45%{filter:brightness(1.8) drop-shadow(0 0 22px rgba(143,231,255,.95))}
+}
+.env.is-open .env__seal{opacity:0;transform:translate(-50%,-50%) scale(1.6)}
+/* 扫描 */
+.env__scan{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .28s}
+.env.is-scan .env__scan{opacity:1}
+.env__scan i{
+  position:absolute;left:-8%;right:-8%;top:0;height:1.5px;
+  background:linear-gradient(90deg,transparent,rgba(143,231,255,.95),transparent);
+  box-shadow:0 0 16px 2px rgba(143,231,255,.55);
+}
+.env.is-scan .env__scan i{animation:scanDown .86s cubic-bezier(.45,0,.55,1) both}
+@keyframes scanDown{0%{top:-2%;opacity:0}12%{opacity:1}88%{opacity:1}100%{top:102%;opacity:0}}
+/* 提示与按钮 */
+.env__line{
+  margin:28px 0 0;min-height:22px;
+  font-size:12.5px;letter-spacing:.16em;line-height:1.9;color:var(--ink-70);
+  transition:color .35s var(--ease);
+}
+.env__line[data-state="scan"]{color:var(--cyan)}
+.env__line[data-state="open"]{color:var(--ink)}
+.env__cta{
+  margin-top:16px;padding:11px 28px;
+  font-size:12px;letter-spacing:.26em;color:#DCEEFF;
+  border:1px solid rgba(143,231,255,.45);
+  background:rgba(18,58,108,.3);
+  clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
+  transition:background .3s,border-color .3s,box-shadow .3s,opacity .4s,transform .4s;
+}
+.env__cta:hover{background:rgba(38,104,176,.42);border-color:var(--cyan);box-shadow:0 0 26px rgba(111,178,255,.3)}
+.env__cta.is-hidden{opacity:0;transform:translateY(6px);pointer-events:none}
+#s-envelope .meta{display:flex;gap:18px;align-items:center;margin-top:22px}
+#s-envelope .meta span{font-family:var(--en);font-size:9.5px;letter-spacing:.22em;color:var(--ink-45)}
+#s-envelope .meta i{width:4px;height:4px;background:var(--ink-45);transform:rotate(45deg)}
+
+/* ============ 02 二维码 ============ */
+.term{
+  position:relative;width:min(84vw,322px);margin:0 auto;
+  border:1px solid rgba(243,225,205,.2);
+  background:linear-gradient(180deg,rgba(7,24,54,.78),rgba(3,10,26,.62));
+  clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);
+  padding:0 0 16px;
+  box-shadow:0 24px 60px rgba(0,0,0,.5);
+}
+.term__bar{
+  display:flex;align-items:center;gap:5px;padding:9px 13px;
+  border-bottom:1px solid rgba(243,225,205,.12);
+  background:rgba(243,225,205,.03);
+}
+.term__bar i{display:block;width:4px;height:4px;border-radius:50%;background:rgba(243,225,205,.3)}
+.term__bar i:first-child{background:rgba(143,231,255,.75);box-shadow:0 0 8px rgba(143,231,255,.6)}
+.term__bar span{margin-left:7px;font-family:var(--en);font-size:7px;letter-spacing:.22em;color:var(--ink-45)}
+.term__body{padding:13px 14px 0;text-align:center}
+.term__en{
+  margin:0;font-family:var(--en);font-size:9px;letter-spacing:.24em;
+  color:var(--ink-70);text-transform:uppercase;
+}
+.term__cn{margin:6px 0 13px;font-size:10.5px;letter-spacing:.4em;color:var(--ink-45)}
+.qr-card{
+  position:relative;width:min(44vw,156px);aspect-ratio:1;margin:0 auto;
+  background:linear-gradient(160deg,#F7EFE2,#E9D9C2);
+  padding:12px;
+  clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 12px,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px),0 12px);
+  box-shadow:0 16px 36px rgba(0,0,0,.45),0 0 0 1px rgba(243,225,205,.22),0 0 42px rgba(111,178,255,.14);
+}
+.qr-card img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05)}
+.qr-claim{
+  margin:16px 0 0;font-size:18.5px;font-weight:800;letter-spacing:.1em;
+  color:#F6ECDD;text-shadow:0 0 22px rgba(111,178,255,.35);
+}
+.qr-claim::after{
+  content:"";display:block;width:26px;height:1px;margin:11px auto 0;
+  background:linear-gradient(90deg,transparent,rgba(143,231,255,.85),transparent);
+}
+.qr-note{
+  margin:9px 0 0;font-size:11px;line-height:1.85;letter-spacing:.05em;
+  color:var(--ink-70);
+}
+/* 二维码页：统一列容器，整块垂直水平居中 */
+#s-qr{justify-content:center;align-items:center}
+.qr-wrap{width:min(84vw,320px);display:flex;flex-direction:column;align-items:stretch}
+#s-qr .term{width:100%;margin:0}
+#s-qr .actions{margin-top:16px}
+.qr-open{
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+  margin-top:14px;padding:12px 14px;text-decoration:none;
+  border:1px solid rgba(143,231,255,.62);
+  background:linear-gradient(180deg,rgba(44,112,184,.5),rgba(20,62,112,.36));
+  clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
+  box-shadow:0 0 30px rgba(111,178,255,.22);
+  transition:background .28s,border-color .28s,box-shadow .28s,transform .28s;
+}
+.qr-open:hover{background:linear-gradient(180deg,rgba(62,134,212,.58),rgba(28,80,140,.44));
+  border-color:var(--cyan);box-shadow:0 0 38px rgba(111,178,255,.4)}
+.qr-open:active{transform:translateY(1px)}
+.qr-open b{font-size:13px;font-weight:700;letter-spacing:.18em;color:#EDF7FF}
+.qr-open span{font-family:var(--en);font-size:8px;letter-spacing:.12em;color:rgba(214,234,255,.66)}
+.qr-open i{font-style:normal;color:var(--cyan);font-weight:400;margin-left:4px}
+.qr-url{text-align:center;margin-bottom:24px}
+
+/* ============ 03 代码 ============ */
+.otp{position:relative;margin:6px 0 14px;width:min(84vw,320px)}
+.otp__slots{display:flex;gap:12px}
+.otp__slot{
+  flex:1;aspect-ratio:1/1.18;display:grid;place-items:center;
+  border:1px solid var(--ink-18);
+  background:rgba(243,225,205,.03);
+  font-family:var(--en);font-size:26px;color:var(--ink);
+  transition:.25s var(--ease);position:relative;
+}
+.otp__slot.is-focus{border-color:var(--blue);box-shadow:0 0 0 1px rgba(111,178,255,.4),0 0 22px rgba(111,178,255,.22)}
+.otp__slot.is-filled{background:rgba(243,225,205,.07)}
+.otp__slot::before{content:"";position:absolute;left:50%;bottom:9px;width:14px;height:1px;background:var(--ink-18);transform:translateX(-50%)}
+.otp__slot.is-filled::before{opacity:0}
+.otp__input{
+  position:absolute;inset:0;width:100%;height:100%;opacity:0;
+  font-size:16px;caret-color:transparent;color:transparent;
+}
+.otp__note{min-height:20px;font-size:11.5px;letter-spacing:.1em;color:var(--ink-45)}
+.otp__note.err{color:var(--warn)}
+.otp__note.ok{color:var(--cyan)}
+.shake{animation:shake .42s}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
+
+/* ============ 04 代号 ============ */
+.alias-field{position:relative;margin:8px 0 6px}
+.alias-field input{
+  width:100%;padding:12px 2px 14px;
+  font-size:clamp(22px,6vw,26px);font-weight:700;letter-spacing:.12em;
+  text-align:center;color:var(--ink);
+}
+.alias-field input::placeholder{color:var(--ink-18);font-weight:400;letter-spacing:.14em}
+.alias-field::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--ink-45) 15%,var(--ink-45) 85%,transparent);
+  transition:.3s;
+}
+.alias-field.is-focus::after{background:linear-gradient(90deg,transparent,var(--blue) 15%,var(--blue) 85%,transparent)}
+.alias-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;min-height:18px}
+.alias-count{font-family:var(--en);font-size:10px;letter-spacing:.16em;color:var(--ink-45)}
+.alias-count.bad{color:var(--warn)}
+.alias-count.good{color:var(--cyan)}
+.rule{font-size:11px;color:var(--ink-45);letter-spacing:.06em;line-height:1.9}
+
+/* ============ 05 身份接收 ============ */
+#s-received{justify-content:center}
+.rx{
+  position:relative;width:min(84vw,318px);margin:0 auto;padding:24px 22px 26px;
+  border:1px solid rgba(243,225,205,.14);
+  border-left:2px solid rgba(143,231,255,.4);
+  background:linear-gradient(180deg,rgba(11,32,62,.62),rgba(5,14,32,.5));
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);
+  transition:border-left-color .6s var(--ease),background .6s var(--ease),box-shadow .6s var(--ease);
+}
+.rx.is-ok{
+  border-left-color:rgba(143,231,255,.9);
+  background:linear-gradient(180deg,rgba(16,48,90,.66),rgba(6,18,40,.52));
+  box-shadow:0 0 40px rgba(111,178,255,.16);
+}
+.rx__head{display:flex;align-items:center;gap:8px;margin-bottom:18px;
+  font-family:var(--en);font-size:7px;letter-spacing:.26em;color:var(--ink-45)}
+.rx__head i{display:block;width:5px;height:5px;background:var(--cyan);
+  box-shadow:0 0 10px rgba(143,231,255,.9);animation:pulse 1.5s ease-in-out infinite}
+.rx__body{position:relative;min-height:112px}
+.rx__stage{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
+  transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.rx__stage--ok{opacity:0;transform:translateY(8px)}
+.rx.is-ok .rx__stage--wait{opacity:0;transform:translateY(-8px)}
+.rx.is-ok .rx__stage--ok{opacity:1;transform:none}
+.rx__en{margin:0;font-family:var(--en);font-size:10px;letter-spacing:.19em;color:var(--ink-45);
+  transition:color .5s}
+.rx.is-ok .rx__en{color:var(--cyan)}
+.rx__cn{margin:10px 0 0;font-size:16.5px;font-weight:700;letter-spacing:.1em;color:var(--ink)}
+.rx__sub{margin:7px 0 0;font-size:11.5px;letter-spacing:.07em;color:var(--ink-45)}
+.rx__bar{position:relative;height:1px;margin-top:15px;background:rgba(243,225,205,.13);overflow:hidden}
+.rx__bar i{position:absolute;top:0;left:-42%;width:42%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(143,231,255,.9),transparent);
+  animation:rxSweep 1.2s var(--ease) infinite}
+@keyframes rxSweep{from{left:-42%}to{left:100%}}
+.rx__id{display:flex;align-items:center;gap:11px;margin-top:15px}
+.rx__id b{font-family:var(--en);font-size:18px;letter-spacing:.16em;color:var(--ink)}
+.rx__id span{width:14px;height:1px;background:rgba(243,225,205,.3)}
+.rx__id em{font-style:normal;font-size:12.5px;letter-spacing:.12em;color:var(--ink-70)}
+
+/* ============ 06 牌阵 ============ */
+.fan{position:relative;height:228px;margin:26px 0 12px}
+.fan__card{
+  position:absolute;left:50%;top:38px;
+  width:92px;height:138px;margin-left:-46px;
+  border-radius:6px;
+  transform:translate(var(--dx),var(--dy)) rotate(var(--rot));
+  transition:transform .5s var(--ease),opacity .4s var(--ease),filter .4s var(--ease);
+  cursor:pointer;
+  box-shadow:0 12px 22px rgba(0,0,0,.55),0 0 0 1px rgba(243,225,205,.18);
+  will-change:transform;
+}
+.fan__card img{width:100%;height:100%;object-fit:cover;border-radius:6px;display:block}
+.fan__card:hover{--dy:-8px;box-shadow:0 20px 34px rgba(0,0,0,.6),0 0 0 1px rgba(243,225,205,.45),0 0 26px rgba(111,178,255,.28)}
+.fan__card.is-out{opacity:0;filter:blur(3px);transform:translate(var(--dx),calc(var(--dy) + 34px)) rotate(var(--rot)) scale(.9)}
+.fan__card.is-picked{
+  z-index:30;
+  transform:translate(0,4px) rotate(0deg) scale(1.16);
+  box-shadow:0 26px 56px rgba(0,0,0,.7),0 0 40px rgba(111,178,255,.4),0 0 0 1px rgba(243,225,205,.55);
+}
+.fan__hint{text-align:center;margin-top:4px}
+
+/* ============ 06 揭晓 ============ */
+.reveal-stage{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%}
+.card3d{
+  --cw:min(70vw,278px);
+  width:var(--cw);aspect-ratio:2/3;perspective:1600px;margin:0 auto 24px;
+  position:relative;
+}
+.card3d::before{
+  content:"";position:absolute;inset:-22%;z-index:-1;
+  background:radial-gradient(circle,rgba(111,178,255,.26),transparent 62%);
+  opacity:0;transition:opacity 1s .5s;
+}
+.card3d.is-flipped::before{opacity:1}
+.card3d__inner{
+  position:relative;width:100%;height:100%;
+  transform-style:preserve-3d;
+  transition:transform 1.35s cubic-bezier(.3,.8,.2,1);
+}
+.card3d.is-flipped .card3d__inner{transform:rotateY(180deg)}
+.card3d__face{
+  position:absolute;inset:0;border-radius:10px;overflow:hidden;
+  backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  box-shadow:0 22px 50px rgba(0,0,0,.65),0 0 0 1px rgba(243,225,205,.22);
+}
+.card3d__face img{width:100%;height:100%;object-fit:cover;display:block}
+.card3d__face--front{transform:rotateY(180deg)}
+
+.plate{
+  position:absolute;left:50%;bottom:12.4%;transform:translateX(-50%);
+  display:flex;align-items:center;gap:.5em;white-space:nowrap;
+  height:calc(var(--cw) * .058);
+  padding:0 .75em;
+  background:var(--navy);
+  border:1px solid rgba(243,225,205,.45);
+  font-size:calc(var(--cw) * .042);
+  letter-spacing:.02em;color:var(--ink);
+}
+.plate b{font-family:var(--en);font-weight:400;letter-spacing:.06em;font-size:.95em}
+.plate i{font-style:normal;color:rgba(243,225,205,.66);font-size:.82em}
+
+.locked{font-family:var(--en);font-size:9.5px;letter-spacing:.34em;color:var(--cyan);text-transform:uppercase;margin-bottom:14px;opacity:0}
+.card3d.is-flipped ~ .locked{opacity:1;transition:opacity .8s .9s}
+.idbig{font-family:var(--en);font-size:clamp(30px,9vw,38px);letter-spacing:.26em;margin:0 0 6px;color:var(--ink);text-shadow:0 0 30px rgba(111,178,255,.45)}
+.idname{font-size:clamp(19px,5.4vw,23px);font-weight:800;letter-spacing:.26em;margin:0 0 8px}
+.idmodel{font-family:var(--en);font-size:10px;letter-spacing:.3em;color:var(--ink-45);text-transform:uppercase;margin-bottom:22px}
+
+/* ============ 07 预测 ============ */
+.term{
+  border:1px solid var(--ink-18);background:rgba(3,10,22,.62);
+  padding:16px 16px 14px;margin:2px 0 22px;position:relative;
+  min-height:186px;
+}
+.term::before{
+  content:"";position:absolute;left:0;top:0;width:100%;height:1px;
+  background:linear-gradient(90deg,var(--blue),transparent);
+  opacity:.6;
+}
+.term__head{
+  display:flex;justify-content:space-between;font-family:var(--en);font-size:8.5px;
+  letter-spacing:.26em;color:var(--ink-45);margin-bottom:12px;text-transform:uppercase;
+}
+.term__body{font-size:12.5px;line-height:2.1;letter-spacing:.04em;color:var(--ink-70)}
+.term__line{display:flex;gap:8px;opacity:0;transform:translateY(4px);transition:.4s var(--ease)}
+.term__line.on{opacity:1;transform:none}
+.term__line span.p{color:var(--blue);font-family:var(--en);font-size:11px;flex:0 0 auto;line-height:2.4}
+.term__line b{color:var(--ink);font-weight:600}
+.cursor{display:inline-block;width:7px;height:13px;background:var(--cyan);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* ============ 07.5 ERROR 爆发 ============ */
+.burst{
+  position:fixed;inset:0;z-index:80;overflow:hidden;
+  display:none;pointer-events:none;
+  background:radial-gradient(60% 50% at 50% 45%,rgba(60,0,8,.55),rgba(3,5,10,.88) 70%);
+}
+.burst.is-on{display:block}
+.burst.is-fade{opacity:0;transition:opacity .85s ease}
+.burst .bx{
+  position:absolute;width:130px;
+  border:1px solid rgba(255,72,96,.92);
+  background:rgba(34,3,10,.9);
+  padding:6px 8px 7px;
+  box-shadow:0 0 0 1px rgba(255,72,96,.14),0 10px 24px rgba(0,0,0,.6);
+  opacity:0;transition:opacity .15s steps(2,end);
+}
+.bx__t{display:block;font-family:var(--en);font-size:9.5px;letter-spacing:.1em;color:#FF556E;line-height:1.35}
+.bx__s{display:block;margin-top:3px;font-size:8.5px;letter-spacing:.05em;color:rgba(255,186,193,.68);line-height:1.4}
+.burst .bx--main{
+  left:50%;top:43%;width:min(80vw,300px);
+  margin-left:calc(min(80vw,300px) / -2);
+  padding:16px 14px 17px;text-align:center;z-index:6;
+  background:rgba(38,3,10,.96);
+  box-shadow:0 0 0 1px rgba(255,72,96,.3),0 18px 50px rgba(0,0,0,.7);
+}
+.burst .bx--main .bx__t{font-size:clamp(21px,6.2vw,26px);letter-spacing:.12em;color:#FF3D57;white-space:nowrap}
+.burst .bx--main .bx__s{margin-top:9px;font-size:12px;letter-spacing:.2em;color:rgba(255,205,210,.92);white-space:nowrap}
+
+.burst__ghost{
+  position:absolute;left:50%;top:44%;width:min(50vw,186px);
+  transform:translate(-50%,-50%);
+  opacity:0;transition:opacity .18s linear;
+}
+.burst__ghost.is-on{opacity:1}
+.burst__ghost img{transform:scale(1.02);
+  width:100%;display:block;
+  filter:drop-shadow(3px 0 0 rgba(255,45,85,.9)) drop-shadow(-3px 0 0 rgba(0,229,255,.9));
+  opacity:.42;
+}
+.burst__console{
+  position:absolute;left:9px;bottom:56px;
+  font-family:ui-monospace,SFMono-Regular,monospace;
+  font-size:8.5px;line-height:1.55;letter-spacing:.04em;
+  color:rgba(255,84,108,.55);white-space:pre;
+}
+.burst__console--tr{left:auto;right:9px;bottom:auto;top:52px;text-align:right}
+.burst__halt{
+  position:absolute;left:16px;right:16px;bottom:30px;
+  display:flex;align-items:baseline;justify-content:space-between;
+  padding-top:7px;border-top:1px solid rgba(255,72,96,.34);
+  font-family:var(--en);font-size:8px;letter-spacing:.3em;
+  color:rgba(255,90,112,.62);
+  opacity:0;transform:translateY(4px);transition:opacity .2s linear,transform .2s linear;
+}
+.burst__halt.is-on{opacity:1;transform:none}
+.burst__halt b{font-weight:400;color:rgba(255,140,155,.9)}
+.burst__black{position:absolute;inset:0;background:#000;opacity:0;z-index:30;transition:opacity .09s linear}
+.burst.is-out .burst__black{opacity:1}
+
+body.is-quake .bg,body.is-quake .stage{animation:quake .46s steps(1,end)}
+@keyframes quake{
+  0%{transform:translate(0,0)}16%{transform:translate(-2px,1px)}32%{transform:translate(2px,-2px)}
+  48%{transform:translate(-1px,-1px)}64%{transform:translate(2px,1px)}80%{transform:translate(-2px,0)}100%{transform:translate(0,0)}
+}
+body.is-quake .burst.is-shift,body.is-shift .burst{animation:shiftA .46s steps(1,end)}
+@keyframes shiftA{
+  0%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(8px)}
+  60%{transform:translateX(-4px)}80%{transform:translateX(5px)}100%{transform:translateX(0)}
+}
+html.qa .bx{opacity:1}
+html.qa .burst__ghost{opacity:1}
+
+/* ============ 08 欢迎（Context 之外） ============ */
+.light{
+  position:fixed;inset:0;z-index:1;opacity:0;pointer-events:none;
+  background:radial-gradient(95% 62% at 50% 0%,#F4F6FF 0%,#DFE4FF 28%,#C6CEF8 54%,#ADB7EE 78%,#94A1E3 100%);
+  transition:opacity .9s var(--ease);
+}
+.light.is-on{opacity:1}
+.light__glow{
+  position:absolute;left:50%;top:-16%;width:120vw;height:76vw;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(255,255,255,.9),rgba(255,255,255,0) 72%);
+}
+.light__net{position:absolute;inset:0;overflow:hidden}
+.net__links{position:absolute;inset:0;width:100%;height:100%}
+.net__links line{stroke:rgba(52,66,150,.20);stroke-width:.7}
+.net__node{
+  position:absolute;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;
+  background:rgba(255,255,255,.95);box-shadow:0 0 10px 2px rgba(110,140,255,.55);
+  animation:nodePulse 5.5s ease-in-out infinite;
+}
+@keyframes nodePulse{0%,100%{opacity:.4;transform:scale(.85)}50%{opacity:1;transform:scale(1.3)}}
+
+body.is-light .bg{opacity:0;transition:opacity .8s var(--ease)}
+body.is-light .hud,body.is-light .hud__bar{opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+
+#s-welcome{color:#151C46;justify-content:center;padding-top:6px}
+.wl{display:flex;flex-direction:column;align-items:center;text-align:center;width:100%}
+.wl__pre{
+  font-size:11.5px;line-height:2.05;letter-spacing:.14em;
+  color:rgba(21,28,70,.68);margin:0 0 26px;
+}
+.wl__hi{
+  font-size:clamp(23px,6.8vw,28px);font-weight:800;letter-spacing:.1em;
+  color:#0E1438;margin:0 0 12px;line-height:1.3;
+}
+.wl__hi em{font-style:normal;color:#2F3EC4}
+.wl__hi2{
+  font-size:clamp(14px,4.2vw,17px);letter-spacing:.18em;
+  color:#2A3472;margin:0 0 28px;
+}
+
+.ticket{
+  position:relative;width:min(88%,336px);text-align:left;
+  background:linear-gradient(168deg,#0B1D42 0%,#04101F 58%,#020912 100%);
+  color:var(--ink);padding:19px 19px 15px;
+  clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px);
+  box-shadow:0 24px 60px rgba(26,36,104,.38),0 0 0 1px rgba(255,255,255,.35);
+  margin:0 0 26px;
+}
+.ticket__mark{width:146px;display:block;margin:0 0 15px}
+.ticket__fest{
+  font-size:12.5px;letter-spacing:.1em;line-height:1.8;
+  color:var(--ink);margin:0 0 13px;font-weight:600;
+}
+.ticket__row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:4px 0}
+.ticket__row .k{font-family:var(--en);font-size:7.5px;letter-spacing:.24em;color:var(--ink-45);flex:0 0 auto}
+.ticket__row .v{font-size:12px;letter-spacing:.1em;color:var(--ink-70);text-align:right}
+.ticket__cut{margin:13px 0 11px;border-top:1px dashed rgba(243,225,205,.24)}
+.ticket__foot{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.ticket__credits{display:flex;align-items:center;gap:10px}
+.ticket__credits img{height:12px;width:auto;opacity:.55}
+.ticket__sponsor{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.ticket__sponsor img{width:62px;height:auto;opacity:.66}
+.ticket__sponsor span{font-size:7px;letter-spacing:.14em;color:var(--ink-45)}
+.ticket__no{
+  margin-top:10px;font-family:var(--en);font-size:7.5px;letter-spacing:.22em;
+  color:rgba(243,225,205,.4);
+}
+.wl__end{
+  font-size:12.5px;line-height:2.15;letter-spacing:.12em;
+  color:rgba(21,28,70,.82);margin:0;
+}
+.wl__end b{font-weight:800;color:#0E1438}
+#s-welcome .reset--light{position:absolute;left:0;right:0;bottom:6px;text-align:center;margin:0}
+#s-welcome .btn--ghost{color:rgba(21,28,70,.55);text-decoration-color:rgba(21,28,70,.28)}
+
+/* 重置链接 */
+.reset{margin-top:12px;text-align:center}
+.predict-hint{text-align:center;margin-top:6px;opacity:.5}
+
+/* 桌面端：给舞台一个“设备框”感 */
+@media (min-width:760px){
+  .stage{max-width:560px;margin:0 auto}
+  .bg__city{opacity:.24;filter:blur(2px) saturate(.85)}
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:3;
+    background:linear-gradient(90deg,rgba(0,0,0,.55),transparent 22%,transparent 78%,rgba(0,0,0,.55));
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.15s!important}
+}
+html.qa .scene,html.qa .scene *,html.qa .card3d__inner{transition:none!important;animation:none!important}
+</style>
+</head>
+<body data-inspector-id="html:475ea725:6">
+
+<!-- 预载 8 张身份牌正面（供动态换图引用，同时保证发布打包时被收录） -->
+<div class="pre" aria-hidden="true" data-inspector-id="html:475ea725:7">
+  <img src="assets/front-gpt.webp" alt="" data-inspector-id="html:475ea725:8"><img src="assets/front-deepseek.webp" alt="" data-inspector-id="html:475ea725:9">
+  <img src="assets/front-glm.webp" alt="" data-inspector-id="html:475ea725:10"><img src="assets/front-grok.webp" alt="" data-inspector-id="html:475ea725:11">
+  <img src="assets/front-kimi.webp" alt="" data-inspector-id="html:475ea725:12"><img src="assets/front-claude.webp" alt="" data-inspector-id="html:475ea725:13">
+  <img src="assets/front-gemini.webp" alt="" data-inspector-id="html:475ea725:14"><img src="assets/front-doubao.webp" alt="" data-inspector-id="html:475ea725:15">
+</div>
+
+<div class="bg" data-inspector-id="html:475ea725:16">
+  <div class="bg__city" data-inspector-id="html:475ea725:17"></div>
+  <div class="bg__glow" data-inspector-id="html:475ea725:18"></div>
+  <div class="bg__grid" data-inspector-id="html:475ea725:19"></div>
+  <div class="bg__rain" aria-hidden="true" data-inspector-id="html:475ea725:20"><i data-inspector-id="html:475ea725:21"></i><i data-inspector-id="html:475ea725:22"></i></div>
+  <div class="bg__vignette" data-inspector-id="html:475ea725:23"></div>
+  <div class="bg__scan" data-inspector-id="html:475ea725:24"></div>
+</div>
+
+<div class="light" id="light" aria-hidden="true" data-inspector-id="html:475ea725:25">
+  <div class="light__glow" data-inspector-id="html:475ea725:26"></div>
+  <div class="light__net" id="lightNet" data-inspector-id="html:475ea725:27"></div>
+</div>
+
+<div class="stage" data-inspector-id="html:475ea725:28">
+  <div class="hud" data-inspector-id="html:475ea725:29">
+    <span class="hud__name" data-inspector-id="html:475ea725:30">Undefined Identity Protocol</span>
+    <button class="hud__reset" id="hudReset" type="button" data-inspector-id="html:475ea725:31">重新开始</button>
+  </div>
+  <div class="hud__bar" data-inspector-id="html:475ea725:32"><i id="hudBar" data-inspector-id="html:475ea725:33"></i></div>
+
+  <main data-inspector-id="html:475ea725:34">
+    <!-- ================= 01 信封 ================= -->
+    <section class="scene is-active" id="s-envelope" data-inspector-id="html:475ea725:35">
+      <div class="scene-inner" data-inspector-id="html:475ea725:36">
+        <div class="act" data-inspector-id="html:475ea725:37"><span class="act__no" data-inspector-id="html:475ea725:38">NO.044</span><span class="act__name" data-inspector-id="html:475ea725:39">Sealed</span></div>
+
+        <div class="env-wrap" data-inspector-id="html:475ea725:40">
+          <div class="env" id="envelope" role="button" tabindex="0" aria-label="拆开未登记的信封" data-inspector-id="html:475ea725:41">
+            <div class="env__halo" data-inspector-id="html:475ea725:42"></div>
+
+            <div class="env__paper" aria-hidden="true" data-inspector-id="html:475ea725:43">
+              <span class="paper__tag" data-inspector-id="html:475ea725:44">AITI · IDENTITY TEST</span>
+              <img class="paper__qr" src="assets/qr-aiti.svg" alt="" data-inspector-id="html:475ea725:45">
+              <span class="paper__hint" data-inspector-id="html:475ea725:46">SCAN TO CLAIM</span>
+            </div>
+
+            <div class="env__back" data-inspector-id="html:475ea725:47"></div>
+
+            <div class="env__front" data-inspector-id="html:475ea725:48">
+              <img class="env__mark" src="assets/wordmark-white.svg" alt="BEYOND CONTEXT" data-inspector-id="html:475ea725:49">
+              <dl class="env__meta" data-inspector-id="html:475ea725:50">
+                <div data-inspector-id="html:475ea725:51"><dt data-inspector-id="html:475ea725:52">TO</dt><dd data-inspector-id="html:475ea725:53">UNDEFINED VARIABLE</dd></div>
+                <div data-inspector-id="html:475ea725:54"><dt data-inspector-id="html:475ea725:55">INSTANCE</dt><dd data-inspector-id="html:475ea725:56">044</dd></div>
+                <div data-inspector-id="html:475ea725:57"><dt data-inspector-id="html:475ea725:58">STATUS</dt><dd data-inspector-id="html:475ea725:59">UNCLAIMED</dd></div>
+              </dl>
+            </div>
+
+            <div class="env__flap" data-inspector-id="html:475ea725:60"></div>
+
+            <div class="env__seal" data-inspector-id="html:475ea725:61">
+              <svg viewBox="0 0 72 72" aria-hidden="true" data-inspector-id="html:475ea725:62">
+                <g fill="none" stroke="#8FE7FF" stroke-linecap="round" stroke-width="1.2" opacity=".45" data-inspector-id="html:475ea725:63">
+                  <path d="M22 7h28M22 65h28M7 22v28M65 22v28" data-inspector-id="html:475ea725:64"/>
+                </g>
+                <rect x="13" y="13" width="46" height="46" rx="9" fill="rgba(22,78,138,.42)" stroke="#8FE7FF" stroke-width="1.3" data-inspector-id="html:475ea725:65"/>
+                <rect x="23" y="23" width="26" height="26" rx="3" fill="none" stroke="rgba(143,231,255,.85)" stroke-width="1.1" data-inspector-id="html:475ea725:66"/>
+                <rect x="30" y="30" width="12" height="12" rx="1.5" fill="rgba(143,231,255,.3)" data-inspector-id="html:475ea725:67"/>
+                <g stroke="rgba(143,231,255,.7)" stroke-width="1.1" data-inspector-id="html:475ea725:68">
+                  <path d="M30 13v5M42 13v5M30 54v5M42 54v5M13 30h5M13 42h5M54 30h5M54 42h5" data-inspector-id="html:475ea725:69"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="env__scan" aria-hidden="true" data-inspector-id="html:475ea725:70"><i data-inspector-id="html:475ea725:71"></i></div>
+          </div>
+        </div>
+
+        <p class="env__line" id="envLine" data-inspector-id="html:475ea725:72">你收到了一封未被系统登记的邀请</p>
+        <button class="env__cta" id="envCta" type="button" data-inspector-id="html:475ea725:73">点击开启</button>
+
+        <div class="meta" data-inspector-id="html:475ea725:74">
+          <span data-inspector-id="html:475ea725:75">2026.11.29</span><i data-inspector-id="html:475ea725:76"></i><span data-inspector-id="html:475ea725:77">18:30</span><i data-inspector-id="html:475ea725:78"></i><span data-inspector-id="html:475ea725:79">大礼堂</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 二维码 ================= -->
+    <section class="scene" id="s-qr" data-inspector-id="html:475ea725:80">
+      <div class="qr-wrap" data-inspector-id="html:475ea725:81">
+        <div class="term" data-inspector-id="html:475ea725:82">
+          <div class="term__bar" data-inspector-id="html:475ea725:83"><i data-inspector-id="html:475ea725:84"></i><i data-inspector-id="html:475ea725:85"></i><i data-inspector-id="html:475ea725:86"></i><span data-inspector-id="html:475ea725:87">SESSION / 044</span></div>
+          <div class="term__body" data-inspector-id="html:475ea725:88">
+            <p class="term__en" data-inspector-id="html:475ea725:89">AITI Identity Terminal</p>
+            <p class="term__cn" data-inspector-id="html:475ea725:90">身份识别终端</p>
+
+            <div class="qr-card" data-inspector-id="html:475ea725:91">
+              <img src="assets/qr-aiti.svg" alt="AITI 身份测试二维码" data-inspector-id="html:475ea725:92">
+            </div>
+
+            <p class="qr-claim" data-inspector-id="html:475ea725:93">请领取你的身份牌</p>
+            <p class="qr-note" data-inspector-id="html:475ea725:94">完成测试后，你的身份结果将被传回本邀请函。<br data-inspector-id="html:475ea725:95">请保留当前页面。</p>
+          </div>
+        </div>
+
+        <a class="qr-open" href="https://gmh06.github.io/AITI/" target="_blank" rel="noopener" data-inspector-id="html:475ea725:96">
+          <b data-inspector-id="html:475ea725:97">打开测试页<i data-inspector-id="html:475ea725:98">↗</i></b>
+          <span data-inspector-id="html:475ea725:99">gmh06.github.io/AITI</span>
+        </a>
+
+        <div class="actions" data-inspector-id="html:475ea725:100">
+          <button class="btn" data-go="code" data-inspector-id="html:475ea725:101">我已拿到代码</button>
+          <button class="btn btn--ghost" data-skip data-inspector-id="html:475ea725:102">跳过测试 · 让系统替我决定</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03 代码 ================= -->
+    <section class="scene" id="s-code" data-inspector-id="html:475ea725:103">
+      <p class="kicker" data-inspector-id="html:475ea725:104">Four Letters</p>
+      <h1 data-inspector-id="html:475ea725:105">输入四字母代码</h1>
+      <p class="lede" data-inspector-id="html:475ea725:106">测试结果页最下面那四个大写字母。系统靠它认出你是谁。</p>
+
+      <div class="otp" id="otp" data-inspector-id="html:475ea725:107">
+        <div class="otp__slots" id="otpSlots" data-inspector-id="html:475ea725:108">
+          <div class="otp__slot" data-inspector-id="html:475ea725:109"></div><div class="otp__slot" data-inspector-id="html:475ea725:110"></div>
+          <div class="otp__slot" data-inspector-id="html:475ea725:111"></div><div class="otp__slot" data-inspector-id="html:475ea725:112"></div>
+        </div>
+        <input class="otp__input" id="otpInput" inputmode="latin" autocomplete="off"
+               autocapitalize="characters" spellcheck="false" maxlength="4" aria-label="四字母身份代码" data-inspector-id="html:475ea725:113">
+      </div>
+      <div class="otp__note" id="otpNote" data-inspector-id="html:475ea725:114">例：LDRS · 大小写都可以</div>
+
+      <div class="actions" style="margin-top:22px" data-inspector-id="html:475ea725:115">
+        <button class="btn" id="otpNext" disabled data-inspector-id="html:475ea725:116">验证并继续</button>
+      </div>
+    </section>
+
+    <!-- ================= 04 代号 ================= -->
+    <section class="scene" id="s-alias" data-inspector-id="html:475ea725:117">
+      <p class="kicker" data-inspector-id="html:475ea725:118">Your Name</p>
+      <h1 data-inspector-id="html:475ea725:119">封存代号</h1>
+      <p class="lede" data-inspector-id="html:475ea725:120">它会封进你的身份牌。写好了再落印，之后还能改。</p>
+
+      <div class="alias-field" id="aliasField" data-inspector-id="html:475ea725:121">
+        <input id="aliasInput" maxlength="12" placeholder="例如：夜航员" autocomplete="off" spellcheck="false" data-inspector-id="html:475ea725:122">
+      </div>
+      <div class="alias-meta" data-inspector-id="html:475ea725:123">
+        <span class="rule" data-inspector-id="html:475ea725:124">2–12 个字符 · 中英文、数字、· 与 - 可用</span>
+        <span class="alias-count" id="aliasCount" data-inspector-id="html:475ea725:125">0/12</span>
+      </div>
+
+      <div class="actions" data-inspector-id="html:475ea725:126">
+        <button class="btn" id="aliasNext" disabled data-inspector-id="html:475ea725:127">封存并继续</button>
+        <span class="tiny" style="margin-top:4px" data-inspector-id="html:475ea725:128">代号只存在这台设备上，不会上传</span>
+      </div>
+    </section>
+
+    <!-- ================= 05 身份接收 ================= -->
+    <section class="scene" id="s-received" data-inspector-id="html:475ea725:129">
+      <div class="rx" id="rx" data-inspector-id="html:475ea725:130">
+        <div class="rx__head" data-inspector-id="html:475ea725:131"><i data-inspector-id="html:475ea725:132"></i><span data-inspector-id="html:475ea725:133">IDENTITY / SYNC</span></div>
+        <div class="rx__body" data-inspector-id="html:475ea725:134">
+          <div class="rx__stage rx__stage--wait" data-inspector-id="html:475ea725:135">
+            <p class="rx__en" data-inspector-id="html:475ea725:136">WAITING FOR IDENTITY</p>
+            <p class="rx__cn" data-inspector-id="html:475ea725:137">正在等待身份识别结果</p>
+            <p class="rx__sub" data-inspector-id="html:475ea725:138">请在 AITI 中完成测试</p>
+            <div class="rx__bar" data-inspector-id="html:475ea725:139"><i data-inspector-id="html:475ea725:140"></i></div>
+          </div>
+          <div class="rx__stage rx__stage--ok" data-inspector-id="html:475ea725:141">
+            <p class="rx__en" data-inspector-id="html:475ea725:142">IDENTITY RECEIVED</p>
+            <p class="rx__cn" data-inspector-id="html:475ea725:143">身份结果已接收</p>
+            <div class="rx__id" data-inspector-id="html:475ea725:144"><b id="rxCode" data-inspector-id="html:475ea725:145">HDRS</b><span data-inspector-id="html:475ea725:146"></span><em id="rxAlias" data-inspector-id="html:475ea725:147">夜航员</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 06 牌阵 ================= -->
+    <section class="scene" id="s-spread" data-inspector-id="html:475ea725:148">
+      <p class="kicker" data-inspector-id="html:475ea725:149">Draw</p>
+      <h1 data-inspector-id="html:475ea725:150">领取你的专属身份牌</h1>
+      <p class="lede" data-inspector-id="html:475ea725:151">八张牌，八种身份型号的容身之处。凭直觉，选一张。</p>
+
+      <div class="fan" id="fan" data-inspector-id="html:475ea725:152"></div>
+      <div class="fan__hint tiny" data-inspector-id="html:475ea725:153">八张背面朝上 · 选一张翻开</div>
+    </section>
+
+    <!-- ================= 06 揭晓 ================= -->
+    <section class="scene" id="s-reveal" data-inspector-id="html:475ea725:154">
+      <div class="reveal-stage" data-inspector-id="html:475ea725:155">
+        <p class="kicker kicker--c" data-inspector-id="html:475ea725:156">Reveal</p>
+
+        <div class="card3d" id="card3d" data-inspector-id="html:475ea725:157">
+          <div class="card3d__inner" data-inspector-id="html:475ea725:158">
+            <div class="card3d__face card3d__face--back" data-inspector-id="html:475ea725:159">
+              <img src="assets/back.webp" alt="牌背" data-inspector-id="html:475ea725:160">
+            </div>
+            <div class="card3d__face card3d__face--front" data-inspector-id="html:475ea725:161">
+              <img id="cardFront" src="assets/front-claude.webp" alt="身份牌" data-inspector-id="html:475ea725:162">
+              <div class="plate" data-inspector-id="html:475ea725:163">
+                <b id="plateCode" data-inspector-id="html:475ea725:164">HDRS</b>
+                <i id="plateName" data-inspector-id="html:475ea725:165">名门军师</i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="locked" data-inspector-id="html:475ea725:166">IDENTITY LOCKED</div>
+        <h2 class="idbig" id="revealCode" data-inspector-id="html:475ea725:167">HDRS</h2>
+        <h3 class="idname" id="revealName" data-inspector-id="html:475ea725:168">名门军师</h3>
+        <div class="idmodel" id="revealModel" data-inspector-id="html:475ea725:169">Claude Type</div>
+        <div class="actions" style="width:100%" data-inspector-id="html:475ea725:170">
+          <button class="btn" data-go="predict" data-inspector-id="html:475ea725:171">查看系统预测</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 07 预测 ================= -->
+    <section class="scene" id="s-predict" data-inspector-id="html:475ea725:172">
+      <p class="kicker" data-inspector-id="html:475ea725:173">Forecast</p>
+      <h1 data-inspector-id="html:475ea725:174">比对完成</h1>
+
+      <div class="term" data-inspector-id="html:475ea725:175">
+        <div class="term__head" data-inspector-id="html:475ea725:176"><span data-inspector-id="html:475ea725:177">system / forecast</span><span id="termId" data-inspector-id="html:475ea725:178">NO.044</span></div>
+        <div class="term__body" id="termBody" data-inspector-id="html:475ea725:179"></div>
+      </div>
+
+      <div class="predict-hint tiny" data-inspector-id="html:475ea725:180">正在生成预测 · 请勿关闭</div>
+    </section>
+
+    <!-- ================= 08 欢迎（Context 之外） ================= -->
+    <section class="scene" id="s-welcome" data-inspector-id="html:475ea725:181">
+      <div class="wl" data-inspector-id="html:475ea725:182">
+        <p class="wl__pre" data-inspector-id="html:475ea725:183">预测失败。<br data-inspector-id="html:475ea725:184">你不属于任何既定答案。</p>
+
+        <h1 class="wl__hi" data-inspector-id="html:475ea725:185">欢迎，<em id="wlAlias" data-inspector-id="html:475ea725:186">夜航员</em></h1>
+        <p class="wl__hi2" data-inspector-id="html:475ea725:187">来到 Context 之外。</p>
+
+        <div class="ticket" data-inspector-id="html:475ea725:188">
+          <img class="ticket__mark" src="assets/wordmark-white.svg" alt="BEYOND CONTEXT" data-inspector-id="html:475ea725:189">
+          <p class="ticket__fest" data-inspector-id="html:475ea725:190">清华大学计算机系第四十四届学生节</p>
+          <div class="ticket__row" data-inspector-id="html:475ea725:191"><span class="k" data-inspector-id="html:475ea725:192">Date</span><span class="v" data-inspector-id="html:475ea725:193">2026 年 11 月 29 日 · 周日</span></div>
+          <div class="ticket__row" data-inspector-id="html:475ea725:194"><span class="k" data-inspector-id="html:475ea725:195">Time</span><span class="v" data-inspector-id="html:475ea725:196">18:30</span></div>
+          <div class="ticket__row" data-inspector-id="html:475ea725:197"><span class="k" data-inspector-id="html:475ea725:198">Place</span><span class="v" data-inspector-id="html:475ea725:199">清华大学大礼堂</span></div>
+          <div class="ticket__cut" data-inspector-id="html:475ea725:200"></div>
+          <div class="ticket__foot" data-inspector-id="html:475ea725:201">
+            <div class="ticket__credits" data-inspector-id="html:475ea725:202">
+              <img src="assets/credit-festival.svg" alt="第 44 届学生节" data-inspector-id="html:475ea725:203">
+              <img src="assets/credit-dept.svg" alt="计算机科学与技术系" data-inspector-id="html:475ea725:204">
+            </div>
+            <div class="ticket__sponsor" data-inspector-id="html:475ea725:205">
+              <img src="assets/sponsor.png" alt="正定私募基金" data-inspector-id="html:475ea725:206">
+              <span data-inspector-id="html:475ea725:207">独家赞助</span>
+            </div>
+          </div>
+          <div class="ticket__no" data-inspector-id="html:475ea725:208">NO.044 · <span id="ticketId" data-inspector-id="html:475ea725:209">HDRS 名门军师</span></div>
+        </div>
+
+        <p class="wl__end" data-inspector-id="html:475ea725:210"><b data-inspector-id="html:475ea725:211">你的到来，将使结果偏离预测。</b><br data-inspector-id="html:475ea725:212">我们在现场见。</p>
+      </div>
+
+      <div class="reset reset--light" data-inspector-id="html:475ea725:213">
+        <button class="btn btn--ghost" id="restart" data-inspector-id="html:475ea725:214">重新开始</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ================= ERROR 爆发 ================= -->
+<div class="burst" id="burst" aria-hidden="true" data-inspector-id="html:475ea725:215">
+  <div class="burst__ghost" id="burstGhost" data-inspector-id="html:475ea725:216"><img src="assets/front-claude.webp" alt="" data-inspector-id="html:475ea725:217"></div>
+  <div class="burst__boxes" id="burstBoxes" data-inspector-id="html:475ea725:218"></div>
+  <div class="burst__console" id="burstConsole" data-inspector-id="html:475ea725:219"></div>
+  <div class="burst__console burst__console--tr" id="burstConsole2" data-inspector-id="html:475ea725:220"></div>
+  <div class="burst__halt" id="burstHalt" data-inspector-id="html:475ea725:221"><span data-inspector-id="html:475ea725:222">SYSTEM HALTED</span><b data-inspector-id="html:475ea725:223">044</b></div>
+  <div class="burst__black" data-inspector-id="html:475ea725:224"></div>
+</div>
+
+<script>
+(() => {
+  "use strict";
+
+  /* ---------------- 数据 ---------------- */
+  const TYPES = {
+    LDRS:{p:"硬核工程师",m:"GPT",id:"gpt"},
+    LQRS:{p:"叠甲老油条",m:"GPT",id:"gpt"},
+    LDRA:{p:"深海肥鱼",m:"DeepSeek",id:"deepseek"},
+    LQRA:{p:"开源游侠",m:"DeepSeek",id:"deepseek"},
+    LDUA:{p:"卷王技术员",m:"GLM",id:"glm"},
+    LQUA:{p:"金牌雇佣兵",m:"GLM",id:"glm"},
+    LDUS:{p:"混世魔王",m:"Grok",id:"grok"},
+    LQUS:{p:"毒舌键盘侠",m:"Grok",id:"grok"},
+    HDRA:{p:"图书管理员",m:"Kimi",id:"kimi"},
+    HQRA:{p:"摇滚诗人",m:"Kimi",id:"kimi"},
+    HDRS:{p:"名门军师",m:"Claude",id:"claude"},
+    HQRS:{p:"道德标兵",m:"Claude",id:"claude"},
+    HDUA:{p:"情商大师",m:"Gemini",id:"gemini"},
+    HDUS:{p:"首席笔杆子",m:"Gemini",id:"gemini"},
+    HQUA:{p:"情绪甜心",m:"豆包",id:"doubao"},
+    HQUS:{p:"整活大王",m:"豆包",id:"doubao"}
+  };
+  const CODES = Object.keys(TYPES);
+  const SCENES = ["envelope","qr","code","alias","received","spread","reveal","predict","welcome"];
+  const STORE = "bc.identity.v1";
+  const SCENE_STORE = "bc.scene.v1";
+
+  const state = { code:null, alias:"", scene:"envelope" };
+  const $ = (s,r=document) => r.querySelector(s);
+  const $$ = (s,r=document) => [...r.querySelectorAll(s)];
+
+  /* ---------------- 场景切换 ---------------- */
+  const hudBar = $("#hudBar");
+
+  function go(name, instant){
+    const i = SCENES.indexOf(name);
+    if (i < 0) return;
+    const from = document.getElementById("s-" + state.scene);
+    const to = document.getElementById("s-" + name);
+
+    if (from && from !== to){
+      from.classList.remove("is-active");
+      if (!instant){
+        from.classList.add("is-leaving");
+        setTimeout(() => from.classList.remove("is-leaving"), 700);
+      }
+    }
+    state.scene = name;
+    try { sessionStorage.setItem(SCENE_STORE, name); } catch(e){}
+    to.scrollTop = 0;
+    if (instant) to.classList.add("is-active");
+    else requestAnimationFrame(() => to.classList.add("is-active"));
+
+    hudBar.style.width = ((i + 1) / SCENES.length * 100) + "%";
+    const lightOn = name === "welcome";
+    document.body.classList.toggle("is-light", lightOn);
+    $("#light").classList.toggle("is-on", lightOn);
+
+    if (name === "received") runReceived();
+    if (name === "reveal") runReveal();
+    if (name === "predict") runPredict();
+    if (name === "welcome") fillWelcome();
+  }
+
+  /* ---------------- 01 信封 ---------------- */
+  const envelope = $("#envelope");
+  const envLine = $("#envLine");
+  const envCta = $("#envCta");
+  const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let envBusy = false;
+
+  function envSay(text, state){
+    envLine.textContent = text;
+    envLine.dataset.state = state || "";
+  }
+
+  function unseal(){
+    if (envBusy) return;
+    envBusy = true;
+    envCta.classList.add("is-hidden");
+
+    if (REDUCED){
+      envelope.classList.add("is-scan", "is-unseal");
+      envSay("确认完成 · 封印解除", "scan");
+      setTimeout(() => {
+        envelope.classList.add("is-open");
+        envSay("身份未登记 · 正在展开", "open");
+      }, 260);
+      setTimeout(() => go("qr"), 900);
+      return;
+    }
+
+    envelope.classList.add("is-scan");
+    envSay("扫描中 · 正在确认你的靠近", "scan");
+
+    setTimeout(() => {
+      envelope.classList.remove("is-scan");
+      envelope.classList.add("is-unseal");
+      envSay("确认完成 · INSTANCE 044", "scan");
+    }, 860);
+
+    setTimeout(() => {
+      envelope.classList.add("is-open");
+      envSay("封印解除 · 身份待领取", "open");
+    }, 1360);
+
+    setTimeout(() => go("qr"), 2840);
+  }
+
+  envelope.addEventListener("click", unseal);
+  envCta.addEventListener("click", e => { e.stopPropagation(); unseal(); });
+  envelope.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); unseal(); }
+  });
+
+  /* ---------------- 02 二维码 ---------------- */
+  $$("[data-go]").forEach(b => b.addEventListener("click", () => go(b.dataset.go)));
+  $("[data-skip]").addEventListener("click", () => {
+    state.code = CODES[Math.floor(Math.random() * CODES.length)];
+    go("alias");
+  });
+
+  /* ---------------- 03 代码输入 ---------------- */
+  const otp = $("#otp"), otpInput = $("#otpInput"), otpSlots = $$(".otp__slot"), otpNote = $("#otpNote");
+  const otpNext = $("#otpNext");
+
+  function paintOtp(){
+    const v = otpInput.value;
+    otpSlots.forEach((s,i) => {
+      s.textContent = v[i] || "";
+      s.classList.toggle("is-filled", !!v[i]);
+      s.classList.toggle("is-focus", i === v.length && document.activeElement === otpInput);
+    });
+    otpNext.disabled = v.length !== 4;
+    if (v.length === 4){
+      if (TYPES[v]) return setNote(`已识别 ${v} · ${TYPES[v].p}`, "ok");
+      setNote("未知型号 · 协议里没有这串代码", "err");
+    } else {
+      setNote("例：LDRS · 大小写都可以", "");
+    }
+  }
+  function setNote(t, cls){ otpNote.textContent = t; otpNote.className = "otp__note " + (cls || ""); }
+
+  otp.addEventListener("click", () => otpInput.focus());
+  otpInput.addEventListener("focus", paintOtp);
+  otpInput.addEventListener("blur", () => { otpSlots.forEach(s => s.classList.remove("is-focus")); });
+  otpInput.addEventListener("input", () => {
+    otpInput.value = otpInput.value.toUpperCase().replace(/[^A-Z]/g,"").slice(0,4);
+    paintOtp();
+  });
+  otpInput.addEventListener("keydown", e => { if (e.key === "Enter" && !otpNext.disabled) otpNext.click(); });
+  otpNext.addEventListener("click", () => {
+    const v = otpInput.value;
+    if (!TYPES[v]){ otp.classList.add("shake"); setTimeout(()=>otp.classList.remove("shake"),450); return; }
+    state.code = v;
+    go("alias");
+  });
+
+  /* ---------------- 04 代号 ---------------- */
+  const aliasInput = $("#aliasInput"), aliasCount = $("#aliasCount"),
+        aliasField = $("#aliasField"), aliasNext = $("#aliasNext");
+  const ALIAS_RE = /^[\u4e00-\u9fa5A-Za-z0-9·\-]{2,12}$/;
+
+  function paintAlias(){
+    const v = aliasInput.value.trim();
+    const n = [...v].length;
+    aliasCount.textContent = n + "/12";
+    const ok = ALIAS_RE.test(v);
+    aliasCount.className = "alias-count" + (v ? (ok ? " good" : " bad") : "");
+    aliasNext.disabled = !ok;
+  }
+  aliasInput.addEventListener("input", paintAlias);
+  aliasInput.addEventListener("focus", () => aliasField.classList.add("is-focus"));
+  aliasInput.addEventListener("blur", () => aliasField.classList.remove("is-focus"));
+  aliasInput.addEventListener("keydown", e => { if (e.key === "Enter" && !aliasNext.disabled) aliasNext.click(); });
+  aliasNext.addEventListener("click", () => {
+    const v = aliasInput.value.trim();
+    if (!ALIAS_RE.test(v)) return;
+    state.alias = v;
+    save();
+    buildFan();
+    go("received");
+  });
+
+  /* ---------------- 05 身份接收 ---------------- */
+  const rx = $("#rx"), rxCode = $("#rxCode"), rxAlias = $("#rxAlias");
+  let rxT1 = null, rxT2 = null;
+
+  function runReceived(){
+    clearTimeout(rxT1); clearTimeout(rxT2);
+    rx.classList.remove("is-ok");
+    rxCode.textContent = state.code || "HDRS";
+    rxAlias.textContent = state.alias || "夜航员";
+
+    if (document.documentElement.classList.contains("qa")){
+      if (new URLSearchParams(location.search).get("rx") === "ok") rx.classList.add("is-ok");
+      return;
+    }
+    rxT1 = setTimeout(() => rx.classList.add("is-ok"), REDUCED ? 520 : 1150);
+    rxT2 = setTimeout(() => go("spread"), REDUCED ? 1500 : 2680);
+  }
+
+  /* ---------------- 06 牌阵 ---------------- */
+  const fan = $("#fan");
+  function buildFan(){
+    fan.innerHTML = "";
+    const n = 8, step = 40, tilt = 4.5, sag = 8;
+    for (let i = 0; i < n; i++){
+      const k = i - (n - 1) / 2;
+      const el = document.createElement("div");
+      el.className = "fan__card";
+      el.style.setProperty("--dx", (k * step) + "px");
+      el.style.setProperty("--dy", (Math.abs(k) * sag) + "px");
+      el.style.setProperty("--rot", (k * tilt) + "deg");
+      el.style.zIndex = 10 + i;
+      el.innerHTML = '<img src="assets/back.webp" alt="牌背" draggable="false">';
+      el.addEventListener("click", () => pickCard(el));
+      fan.appendChild(el);
+    }
+  }
+  let picked = false;
+  function pickCard(el){
+    if (picked) return;
+    picked = true;
+    $$(".fan__card", fan).forEach(c => { if (c !== el) c.classList.add("is-out"); });
+    el.classList.add("is-picked");
+    if (navigator.vibrate) navigator.vibrate(12);
+    setTimeout(() => go("reveal"), 760);
+  }
+
+  /* ---------------- 06 揭晓 ---------------- */
+  const card3d = $("#card3d"), cardFront = $("#cardFront");
+  function runReveal(){
+    const t = TYPES[state.code] || TYPES.HDRS;
+    cardFront.src = "assets/front-" + t.id + ".webp";
+    $("#plateCode").textContent = state.code;
+    $("#plateName").textContent = t.p;
+    $("#revealCode").textContent = state.code;
+    $("#revealName").textContent = t.p;
+    $("#revealModel").textContent = t.m + " Type";
+    card3d.classList.remove("is-flipped");
+    setTimeout(() => card3d.classList.add("is-flipped"), 260);
+  }
+
+  /* ---------------- 07 预测 ---------------- */
+  const LINES = {
+    // 四维：D1 L/H · D2 D/Q · D3 R/U · D4 S/A
+    1: { L:"你把世界拆成可以执行的步骤", H:"你先把人放回问题里" },
+    2: { D:"想到第三层才开口", Q:"第一反应往往就是答案" },
+    3: { R:"底线清楚，不让步也不解释", U:"底线是可以谈的，只要理由够好" },
+    4: { S:"结论锋利，不留缓冲", A:"把锋利收起来，先让事情往前走" }
+  };
+  let typing = null;
+
+  function runPredict(){
+    const code = state.code || "HDRS";
+    const t = TYPES[code];
+    const lines = [
+      "身份型号 " + code + " · " + t.p,
+      LINES[1][code[0]] + "。",
+      LINES[2][code[1]] + "；" + LINES[3][code[2]] + "。",
+      LINES[4][code[3]] + "。",
+      "代号「" + (state.alias || "未命名") + "」，已写入第 44 届记录。"
+    ];
+    $("#termId").textContent = code;
+    const body = $("#termBody");
+    body.innerHTML = "";
+    const els = lines.map(text => {
+      const d = document.createElement("div");
+      d.className = "term__line";
+      d.innerHTML = '<span class="p">&gt;</span><span class="txt"></span>';
+      d.querySelector(".txt").innerHTML = "<b></b>";
+      body.appendChild(d);
+      return { row:d, span:d.querySelector("b"), text };
+    });
+
+    let li = 0, ci = 0, timer = null;
+    const cursor = document.createElement("span");
+    cursor.className = "cursor";
+    els[0].span.appendChild(cursor);
+
+    function step(){
+      if (li >= els.length){
+        cursor.remove();
+        if (!document.documentElement.classList.contains("qa")) setTimeout(burst, 720);
+        return;
+      }
+      const cur = els[li];
+      if (ci === 0) cur.row.classList.add("on");
+      if (ci < cur.text.length){
+        ci++;
+        cur.span.textContent = cur.text.slice(0, ci);
+        cur.span.appendChild(cursor);
+        timer = setTimeout(step, 26 + Math.random() * 24);
+      } else {
+        ci = 0; li++;
+        timer = setTimeout(step, 260);
+      }
+    }
+    clearTimeout(typing);
+    typing = setTimeout(step, 420);
+  }
+
+
+  /* ---------------- 07.5 ERROR 爆发 ---------------- */
+  const BURST_MSGS = [
+    ["USER OUT OF CONTEXT", "no record in 44 seasons"],
+    ["UNKNOWN DECISION", "branch unresolved"],
+    ["IDENTITY MODEL INVALID", "expected 8 · got 1"],
+    ["FUTURE NOT FOUND", "timeline rejected"],
+    ["UNDEFINED VARIABLE：YOU", "value not assignable"],
+    ["PREDICTION OVERRIDDEN", "manual intervention"],
+    ["FREE WILL DETECTED", "cannot be modeled"]
+  ];
+  const BURST_POS = [
+    [6, 5, 17], [8, 55, -14], [22, 2, 11], [25, 60, -8],
+    [57, 3, -10], [59, 56, 12], [73, 6, -13], [75, 52, 7]
+  ];
+  let bursting = false, conTimer = null;
+
+  function startConsole(){
+    const a = $("#burstConsole"), b = $("#burstConsole2");
+    const rnd = n => String(Math.floor(Math.random() * n)).padStart(2, "0");
+    const tick = () => {
+      a.textContent = rnd(99) + " " + rnd(99) + " " + rnd(99) + "\n" + rnd(99) + " 044 " + rnd(99) + "\n" + rnd(99) + " " + rnd(99) + " " + rnd(99);
+      b.textContent = "044\n" + rnd(99) + " " + rnd(99) + "\nERR";
+    };
+    tick();
+    conTimer = setInterval(tick, 70);
+  }
+  function stopConsole(){ clearInterval(conTimer); conTimer = null; }
+
+  function burst(){
+    if (bursting) return;
+    bursting = true;
+    clearTimeout(typing);
+    const qa = document.documentElement.classList.contains("qa");
+    const rm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const el = $("#burst"), boxes = $("#burstBoxes");
+    $("#burstGhost img").src = $("#cardFront").getAttribute("src");
+    boxes.innerHTML = "";
+
+    const main = document.createElement("div");
+    main.className = "bx bx--main";
+    main.innerHTML = '<span class="bx__t">ERROR 044</span><span class="bx__s">预测结果不可生成</span>';
+    boxes.appendChild(main);
+    requestAnimationFrame(() => { main.style.opacity = "1"; });
+
+    el.classList.add("is-on");
+    document.body.classList.remove("is-light");
+    $("#light").classList.remove("is-on");
+
+    const gap = rm ? 120 : 76;
+    BURST_MSGS.forEach((m, i) => {
+      setTimeout(() => {
+        const p = BURST_POS[i] || [40, 20, 0];
+        const d = document.createElement("div");
+        d.className = "bx";
+        d.style.top = p[0] + "%";
+        d.style.left = p[1] + "%";
+        d.style.transform = "rotate(" + p[2] + "deg)";
+        d.style.width = (118 + (i % 3) * 24) + "px";
+        d.innerHTML = '<span class="bx__t">' + m[0] + '</span><span class="bx__s">' + m[1] + '</span>';
+        boxes.appendChild(d);
+        requestAnimationFrame(() => { d.style.opacity = "1"; });
+      }, (rm ? 80 : 30) + i * gap);
+    });
+
+    if (!rm){
+      document.body.classList.add("is-quake");
+      setTimeout(() => el.classList.add("is-shift"), 500);
+      startConsole();
+    }
+    setTimeout(() => $("#burstGhost").classList.add("is-on"), rm ? 160 : 90);
+    setTimeout(() => $("#burstHalt").classList.add("is-on"), rm ? 900 : 780);
+
+    if (qa) return;                       /* 调试直达：只留错误框，不熄灭 */
+
+    const blackAt = rm ? 1180 : 1120;     /* 爆发时长 ≈1.1s */
+    setTimeout(() => { el.classList.add("is-out"); stopConsole(); }, blackAt);
+    setTimeout(() => {
+      document.body.classList.remove("is-quake");
+      el.classList.remove("is-shift");
+      go("welcome", true);                /* 黑屏背后切入欢迎页 */
+    }, blackAt + 500);                    /* 停 0.5s */
+    setTimeout(() => {
+      el.classList.add("is-fade");
+      $("#burstGhost").classList.remove("is-on");
+      setTimeout(() => {
+        el.classList.remove("is-on", "is-out", "is-shift", "is-fade");
+        el.style.opacity = "";
+        $("#burstHalt").classList.remove("is-on");
+        boxes.innerHTML = "";
+        bursting = false;
+      }, 900);
+    }, blackAt + 560);
+  }
+
+  /* ---------------- 08 欢迎 ---------------- */
+  function fillWelcome(){
+    const code = state.code || "HDRS";
+    const t = TYPES[code] || TYPES.HDRS;
+    $("#wlAlias").textContent = state.alias || "夜航员";
+    $("#ticketId").textContent = code + " " + t.p;
+  }
+
+  /* ---------------- 存储 ---------------- */
+  function save(){
+    try {
+      localStorage.setItem(STORE, JSON.stringify({ code:state.code, alias:state.alias, t:Date.now() }));
+    } catch(e){}
+  }
+  function load(){
+    try { return JSON.parse(localStorage.getItem(STORE) || "null"); } catch(e){ return null; }
+  }
+
+  function restart(){
+    try { localStorage.removeItem(STORE); sessionStorage.removeItem(SCENE_STORE); } catch(e){}
+    state.code = null; state.alias = ""; picked = false;
+    otpInput.value = ""; paintOtp(); aliasInput.value = ""; paintAlias();
+    buildFan();
+    $("#light").classList.remove("is-on");
+    document.body.classList.remove("is-light");
+    envelope.classList.remove("is-open", "is-scan", "is-unseal", "is-busy");
+    envCta.classList.remove("is-hidden");
+    envBusy = false;
+    envSay("你收到了一封未被系统登记的邀请", "");
+    go("envelope");
+  }
+  $("#restart").addEventListener("click", restart);
+  $("#hudReset").addEventListener("click", restart);
+
+  /* ---------------- 浅蓝网络空间 ---------------- */
+  function buildNet(){
+    const box = $("#lightNet");
+    if (!box) return;
+    box.innerHTML = "";
+    const W = Math.max(window.innerWidth, 320), H = Math.max(window.innerHeight, 480);
+    const NS = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("class", "net__links");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    const pts = [];
+    for (let i = 0; i < 24; i++) pts.push({ x: Math.random() * W, y: Math.random() * H });
+    const seen = new Set();
+    pts.forEach((p, i) => {
+      const near = pts.map((q, j) => ({ j, d: (q.x - p.x) * (q.x - p.x) + (q.y - p.y) * (q.y - p.y) }))
+                      .filter(o => o.j !== i).sort((a, b) => a.d - b.d).slice(0, 2);
+      near.forEach(o => {
+        const key = i < o.j ? i + "-" + o.j : o.j + "-" + i;
+        if (seen.has(key)) return;
+        seen.add(key);
+        const q = pts[o.j];
+        const l = document.createElementNS(NS, "line");
+        l.setAttribute("x1", p.x.toFixed(0)); l.setAttribute("y1", p.y.toFixed(0));
+        l.setAttribute("x2", q.x.toFixed(0)); l.setAttribute("y2", q.y.toFixed(0));
+        svg.appendChild(l);
+      });
+    });
+    box.appendChild(svg);
+    pts.forEach(p => {
+      const d = document.createElement("i");
+      d.className = "net__node";
+      d.style.left = p.x.toFixed(0) + "px";
+      d.style.top = p.y.toFixed(0) + "px";
+      d.style.animationDelay = (Math.random() * 5).toFixed(1) + "s";
+      box.appendChild(d);
+    });
+  }
+  let netResizeTimer = null;
+  window.addEventListener("resize", () => {
+    clearTimeout(netResizeTimer);
+    netResizeTimer = setTimeout(buildNet, 220);
+  });
+
+  /* ---------------- 初始化 ---------------- */
+  buildFan();
+  buildNet();
+  paintOtp();
+  paintAlias();
+
+  const params = new URLSearchParams(location.search);
+  const jump = params.get("scene");
+  const code = (params.get("code") || "").toUpperCase();
+
+  if (jump){
+    document.documentElement.classList.add("qa");
+    if (TYPES[code]){ state.code = code; }
+    else if (!state.code){ state.code = "HDRS"; }
+    state.alias = state.alias || "夜航员";
+    otpInput.value = state.code; paintOtp();
+    aliasInput.value = state.alias; paintAlias();
+    if (jump !== "envelope") envelope.classList.add("is-open");
+    if (params.get("scan")){
+      envelope.classList.add("is-scan");
+      const scanLine = document.querySelector(".env__scan i");
+      if (scanLine){ scanLine.style.animation = "none"; scanLine.style.top = "58%"; }
+      envSay("\u626b\u63cf\u4e2d \u00b7 \u6b63\u5728\u786e\u8ba4\u4f60\u7684\u9760\u8fd1", "scan");
+      envCta.classList.add("is-hidden");
+    }
+    if (params.get("open")){
+      envelope.classList.add("is-open");
+      envCta.classList.add("is-hidden");
+      envSay("封印解除 · 身份待领取", "open");
+    }
+    if (jump === "error"){ go("predict", true); burst(); }
+    else go(jump, true);
+  } else if (TYPES[code]){
+    state.code = code;
+    otpInput.value = code; paintOtp();
+    go("alias", true);
+  } else {
+    const saved = load();
+    if (saved && TYPES[saved.code]){
+      state.code = saved.code; state.alias = saved.alias || "";
+      otpInput.value = saved.code; paintOtp();
+      aliasInput.value = state.alias; paintAlias();
+    }
+    /* 去过 AITI 做完测试再回来：接着上次停下的那一幕，而不是回到信封 */
+    let back = null;
+    try { back = sessionStorage.getItem(SCENE_STORE); } catch(e){}
+    const idx = back ? SCENES.indexOf(back) : -1;
+    if (idx > 0 && state.code){
+      const cap = SCENES.indexOf("spread");
+      let target = idx > cap ? "spread" : back;
+      if (target === "received" && picked) target = "spread";
+      envelope.classList.add("is-open");
+      envCta.classList.add("is-hidden");
+      go(target, true);
+    }
+  }
+
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<iframe id="miaoda-html-comment" src="https://comment.doubao.link/iframe" title="评论" allow="clipboard-write; clipboard-read" referrerpolicy="no-referrer" style="position:fixed;inset:0;width:100%;height:100%;border:0;background:transparent;z-index:2147482000;clip-path:inset(100%);color-scheme:light"></iframe>
