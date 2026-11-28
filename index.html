@@ -341,7 +341,20 @@ h1 .light{color:inherit;font-weight:800}
 #s-qr{justify-content:center;align-items:center}
 .qr-wrap{width:min(84vw,320px);display:flex;flex-direction:column;align-items:stretch}
 #s-qr .term{width:100%;margin:0}
-#s-qr .actions{margin-top:16px}
+#s-qr .actions{margin-top:16px;align-items:stretch}
+/* 跳过测试：与上面两个按钮同宽同高，仅作幽灵态区分 */
+#s-qr .btn--ghost{
+  width:100%;height:52px;padding:0 14px;
+  display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid rgba(243,225,205,.26);
+  background:rgba(243,225,205,.02);
+  font-size:12px;letter-spacing:.18em;color:var(--ink-70);
+  text-decoration:none;
+}
+#s-qr .btn--ghost:hover{
+  color:var(--ink);border-color:var(--ink-45);
+  background:rgba(243,225,205,.06);box-shadow:0 0 22px rgba(243,225,205,.08);
+}
 .qr-open{
   display:flex;flex-direction:column;align-items:center;gap:4px;
   margin-top:14px;padding:12px 14px;text-decoration:none;
